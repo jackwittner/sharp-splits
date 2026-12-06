@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:23:15.113135-06:00",
+ "updated": "2026-12-06T17:22:25.914437-06:00",
  "counts": {
   "NFL": 0,
   "NCAAF": 1,
@@ -21,15 +21,15 @@
   },
   {
    "league": "NBA",
-   "matchup": "NBA Prop Bets: Magic @ Cavaliers Best Bets for Sunday 12/6/26",
+   "matchup": "NBA Prop Bets: Lakers @ Thunder Best Bets for Sunday 12/6/26",
    "start": "Sun 12/6 \u00b7 7:10 PM ET",
    "market": "Spread",
    "side": "LA Clippers +6.5",
    "odds": "-109",
-   "bets": 40,
-   "handle": 51,
-   "gap": 11,
-   "tier": "Solid"
+   "bets": 41,
+   "handle": 75,
+   "gap": 34,
+   "tier": "Strong"
   }
  ],
  "games": [
@@ -44,13 +44,13 @@
       {
        "label": "Navy",
        "odds": "-108",
-       "handle": 35,
+       "handle": 37,
        "bets": 47
       },
       {
        "label": "Army",
        "odds": "-112",
-       "handle": 65,
+       "handle": 63,
        "bets": 53
       }
      ]
@@ -93,7 +93,7 @@
   },
   {
    "league": "NBA",
-   "matchup": "NBA Prop Bets: Magic @ Cavaliers Best Bets for Sunday 12/6/26",
+   "matchup": "NBA Prop Bets: Lakers @ Thunder Best Bets for Sunday 12/6/26",
    "start": "Sun 12/6 \u00b7 7:10 PM ET",
    "markets": [
     {
@@ -101,15 +101,15 @@
      "sides": [
       {
        "label": "MIN Timberwolves",
-       "odds": "-265",
-       "handle": 76,
-       "bets": 92
+       "odds": "-250",
+       "handle": 70,
+       "bets": 89
       },
       {
        "label": "LA Clippers",
-       "odds": "+217",
-       "handle": 24,
-       "bets": 8
+       "odds": "+206",
+       "handle": 30,
+       "bets": 11
       }
      ]
     },
@@ -119,14 +119,14 @@
       {
        "label": "MIN Timberwolves -6.5",
        "odds": "-111",
-       "handle": 49,
-       "bets": 60
+       "handle": 25,
+       "bets": 59
       },
       {
        "label": "LA Clippers +6.5",
        "odds": "-109",
-       "handle": 51,
-       "bets": 40
+       "handle": 75,
+       "bets": 41
       }
      ]
     },
@@ -136,14 +136,14 @@
       {
        "label": "Over 217.5",
        "odds": "-107",
-       "handle": 66,
-       "bets": 51
+       "handle": 78,
+       "bets": 57
       },
       {
        "label": "Under 217.5",
        "odds": "-113",
-       "handle": 34,
-       "bets": 49
+       "handle": 22,
+       "bets": 43
       }
      ]
     }
@@ -160,14 +160,14 @@
       {
        "label": "Missouri State",
        "odds": "+470",
-       "handle": 35,
-       "bets": 9
+       "handle": 20,
+       "bets": 13
       },
       {
        "label": "Tulsa",
        "odds": "-650",
-       "handle": 65,
-       "bets": 91
+       "handle": 80,
+       "bets": 87
       }
      ]
     },
@@ -177,14 +177,14 @@
       {
        "label": "Tulsa -11.5",
        "odds": "-103",
-       "handle": 11,
-       "bets": 40
+       "handle": 12,
+       "bets": 36
       },
       {
        "label": "Missouri State +11.5",
        "odds": "-117",
-       "handle": 89,
-       "bets": 60
+       "handle": 88,
+       "bets": 64
       }
      ]
     },
@@ -194,14 +194,14 @@
       {
        "label": "Over 141.5",
        "odds": "-111",
-       "handle": 42,
-       "bets": 33
+       "handle": 49,
+       "bets": 47
       },
       {
        "label": "Under 141.5",
        "odds": "-108",
-       "handle": 58,
-       "bets": 67
+       "handle": 51,
+       "bets": 53
       }
      ]
     }
@@ -217,15 +217,15 @@
      "sides": [
       {
        "label": "Tennessee",
-       "odds": "-218",
+       "odds": "-205",
        "handle": 98,
-       "bets": 94
+       "bets": 92
       },
       {
        "label": "NC State",
-       "odds": "+180",
+       "odds": "+170",
        "handle": 2,
-       "bets": 6
+       "bets": 8
       }
      ]
     },
@@ -234,15 +234,15 @@
      "sides": [
       {
        "label": "Tennessee -5.5",
-       "odds": "-105",
-       "handle": 95,
-       "bets": 88
+       "odds": "-108",
+       "handle": 82,
+       "bets": 86
       },
       {
        "label": "NC State +5.5",
-       "odds": "-115",
-       "handle": 5,
-       "bets": 12
+       "odds": "-112",
+       "handle": 18,
+       "bets": 14
       }
      ]
     },
@@ -252,14 +252,14 @@
       {
        "label": "Over 146.5",
        "odds": "-114",
-       "handle": 90,
-       "bets": 58
+       "handle": 92,
+       "bets": 60
       },
       {
        "label": "Under 146.5",
        "odds": "-106",
-       "handle": 10,
-       "bets": 42
+       "handle": 8,
+       "bets": 40
       }
      ]
     }
@@ -293,14 +293,14 @@
       {
        "label": "Vanderbilt -9.5",
        "odds": "-112",
-       "handle": 73,
-       "bets": 97
+       "handle": 50,
+       "bets": 88
       },
       {
        "label": "California +9.5",
        "odds": "-108",
-       "handle": 27,
-       "bets": 3
+       "handle": 50,
+       "bets": 12
       }
      ]
     },
@@ -310,14 +310,14 @@
       {
        "label": "Over 151.5",
        "odds": "-105",
-       "handle": 1,
-       "bets": 10
+       "handle": 43,
+       "bets": 23
       },
       {
        "label": "Under 151.5",
        "odds": "-116",
-       "handle": 99,
-       "bets": 90
+       "handle": 57,
+       "bets": 77
       }
      ]
     }
