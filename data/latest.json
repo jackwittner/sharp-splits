@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:51:03.857033-06:00",
+ "updated": "2026-12-07T09:58:07.090979-06:00",
  "counts": {
   "NFL": 0,
   "NCAAF": 1,
@@ -9,26 +9,86 @@
  "signals": [
   {
    "league": "NCAAB",
-   "matchup": "NC Central @ VCU",
+   "matchup": "NJIT @ Seton Hall",
    "start": "Mon 12/7 \u00b7 7:00 PM ET",
-   "market": "Spread",
-   "side": "NC Central +31.5",
-   "odds": "-114",
-   "bets": 40,
-   "handle": 98,
-   "gap": 58,
+   "market": "Moneyline",
+   "side": "NJIT",
+   "odds": "+3500",
+   "bets": 25,
+   "handle": 96,
+   "gap": 71,
    "tier": "Strong"
   },
   {
-   "league": "NBA",
-   "matchup": "GS Warriors @ NO Pelicans",
-   "start": "Mon 12/7 \u00b7 8:10 PM ET",
+   "league": "NCAAB",
+   "matchup": "East Texas A&M @ Lamar",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Total",
+   "side": "Over 151.5",
+   "odds": "-111",
+   "bets": 29,
+   "handle": 97,
+   "gap": 68,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Alabama A&M @ Mississippi State",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
    "market": "Moneyline",
-   "side": "NO Pelicans",
-   "odds": "+124",
-   "bets": 26,
-   "handle": 81,
-   "gap": 55,
+   "side": "Alabama A&M",
+   "odds": "+2500",
+   "bets": 10,
+   "handle": 73,
+   "gap": 63,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "NJIT @ Seton Hall",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Total",
+   "side": "Under 136.5",
+   "odds": "-110",
+   "bets": 38,
+   "handle": 98,
+   "gap": 60,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Fairleigh Dickinson @ Fordham",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Total",
+   "side": "Under 139.5",
+   "odds": "-106",
+   "bets": 33,
+   "handle": 79,
+   "gap": 46,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "William & Mary @ Ole Miss",
+   "start": "Mon 12/7 \u00b7 8:00 PM ET",
+   "market": "Total",
+   "side": "Over 155.5",
+   "odds": "-112",
+   "bets": 29,
+   "handle": 75,
+   "gap": 46,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Incarnate Word @ McNeese",
+   "start": "Mon 12/7 \u00b7 7:30 PM ET",
+   "market": "Total",
+   "side": "Over 144.5",
+   "odds": "-105",
+   "bets": 33,
+   "handle": 76,
+   "gap": 43,
    "tier": "Strong"
   },
   {
@@ -37,23 +97,155 @@
    "start": "Sat 12/12 \u00b7 3:00 PM ET",
    "market": "Total",
    "side": "Under 37.5",
-   "odds": "-102",
-   "bets": 44,
+   "odds": "-110",
+   "bets": 45,
    "handle": 87,
-   "gap": 43,
+   "gap": 42,
    "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Incarnate Word @ McNeese",
+   "start": "Mon 12/7 \u00b7 7:30 PM ET",
+   "market": "Spread",
+   "side": "Incarnate Word +17.5",
+   "odds": "-110",
+   "bets": 48,
+   "handle": 89,
+   "gap": 41,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "East Texas A&M @ Lamar",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Spread",
+   "side": "East Texas A&M +10.5",
+   "odds": "-107",
+   "bets": 46,
+   "handle": 86,
+   "gap": 40,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Houston Christian @ SE Louisiana",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Spread",
+   "side": "Houston Christian -1.5",
+   "odds": "-114",
+   "bets": 44,
+   "handle": 84,
+   "gap": 40,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Alabama State @ Oklahoma",
+   "start": "Mon 12/7 \u00b7 9:00 PM ET",
+   "market": "Spread",
+   "side": "Oklahoma -24.5",
+   "odds": "-112",
+   "bets": 33,
+   "handle": 62,
+   "gap": 29,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "NC Central @ VCU",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Spread",
+   "side": "NC Central +30.5",
+   "odds": "-116",
+   "bets": 30,
+   "handle": 56,
+   "gap": 26,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "William & Mary @ Ole Miss",
+   "start": "Mon 12/7 \u00b7 8:00 PM ET",
+   "market": "Spread",
+   "side": "Ole Miss -21.5",
+   "odds": "-110",
+   "bets": 49,
+   "handle": 74,
+   "gap": 25,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Indiana @ Iowa",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Moneyline",
+   "side": "Iowa",
+   "odds": "-122",
+   "bets": 32,
+   "handle": 55,
+   "gap": 23,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Houston Christian @ SE Louisiana",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Moneyline",
+   "side": "SE Louisiana",
+   "odds": "+100",
+   "bets": 35,
+   "handle": 57,
+   "gap": 22,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "A&M-Corpus Christi @ New Orleans",
+   "start": "Mon 12/7 \u00b7 7:30 PM ET",
+   "market": "Spread",
+   "side": "A&M-Corpus Christi -3.5",
+   "odds": "-111",
+   "bets": 45,
+   "handle": 65,
+   "gap": 20,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Alabama A&M @ Mississippi State",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Spread",
+   "side": "Alabama A&M +25.5",
+   "odds": "-106",
+   "bets": 47,
+   "handle": 66,
+   "gap": 19,
+   "tier": "Solid"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Fairleigh Dickinson @ Fordham",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "market": "Spread",
+   "side": "Fordham -17.5",
+   "odds": "-102",
+   "bets": 46,
+   "handle": 64,
+   "gap": 18,
+   "tier": "Solid"
   },
   {
    "league": "NCAAB",
    "matchup": "Florida Gulf Coast @ Loyola Marymount",
    "start": "Mon 12/7 \u00b7 7:30 PM ET",
-   "market": "Moneyline",
-   "side": "Florida Gulf Coast",
-   "odds": "+320",
-   "bets": 33,
-   "handle": 71,
-   "gap": 38,
-   "tier": "Strong"
+   "market": "Spread",
+   "side": "Florida Gulf Coast +7.5",
+   "odds": "-110",
+   "bets": 47,
+   "handle": 60,
+   "gap": 13,
+   "tier": "Solid"
   }
  ],
  "games": [
@@ -67,14 +259,14 @@
      "sides": [
       {
        "label": "Navy",
-       "odds": "-108",
-       "handle": 39,
+       "odds": "-102",
+       "handle": 38,
        "bets": 46
       },
       {
        "label": "Army",
-       "odds": "-112",
-       "handle": 61,
+       "odds": "-118",
+       "handle": 62,
        "bets": 54
       }
      ]
@@ -101,15 +293,15 @@
      "sides": [
       {
        "label": "Over 37.5",
-       "odds": "-118",
+       "odds": "-110",
        "handle": 13,
-       "bets": 56
+       "bets": 55
       },
       {
        "label": "Under 37.5",
-       "odds": "-102",
+       "odds": "-110",
        "handle": 87,
-       "bets": 44
+       "bets": 45
       }
      ]
     }
@@ -125,15 +317,15 @@
      "sides": [
       {
        "label": "NO Pelicans",
-       "odds": "+124",
-       "handle": 81,
-       "bets": 26
+       "odds": "+130",
+       "handle": 48,
+       "bets": 22
       },
       {
        "label": "GS Warriors",
-       "odds": "-148",
-       "handle": 19,
-       "bets": 74
+       "odds": "-155",
+       "handle": 52,
+       "bets": 78
       }
      ]
     },
@@ -141,16 +333,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "GS Warriors -3.5",
-       "odds": "-110",
-       "handle": 0,
-       "bets": 0
+       "label": "GS Warriors -2.5",
+       "odds": "-118",
+       "handle": 73,
+       "bets": 52
       },
       {
-       "label": "NO Pelicans +3.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
+       "label": "NO Pelicans +2.5",
+       "odds": "-103",
+       "handle": 27,
+       "bets": 48
       }
      ]
     },
@@ -158,16 +350,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 231.5",
-       "odds": "-110",
-       "handle": 54,
-       "bets": 83
+       "label": "Over 232.5",
+       "odds": "-105",
+       "handle": 51,
+       "bets": 67
       },
       {
-       "label": "Under 231.5",
-       "odds": "-110",
-       "handle": 46,
-       "bets": 17
+       "label": "Under 232.5",
+       "odds": "-115",
+       "handle": 49,
+       "bets": 33
       }
      ]
     }
@@ -183,15 +375,15 @@
      "sides": [
       {
        "label": "Iowa",
-       "odds": "-142",
-       "handle": 21,
-       "bets": 21
+       "odds": "-122",
+       "handle": 55,
+       "bets": 32
       },
       {
        "label": "Indiana",
-       "odds": "+120",
-       "handle": 79,
-       "bets": 79
+       "odds": "+102",
+       "handle": 45,
+       "bets": 68
       }
      ]
     },
@@ -199,16 +391,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Iowa -2.5",
-       "odds": "-113",
-       "handle": 42,
-       "bets": 21
+       "label": "Iowa -1.5",
+       "odds": "-112",
+       "handle": 76,
+       "bets": 53
       },
       {
-       "label": "Indiana +2.5",
-       "odds": "-107",
-       "handle": 58,
-       "bets": 79
+       "label": "Indiana +1.5",
+       "odds": "-108",
+       "handle": 24,
+       "bets": 47
       }
      ]
     },
@@ -216,16 +408,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 139.5",
-       "odds": "-116",
+       "label": "Over 137.5",
+       "odds": "-110",
        "handle": 100,
-       "bets": 100
+       "bets": 75
       },
       {
-       "label": "Under 139.5",
-       "odds": "-105",
+       "label": "Under 137.5",
+       "odds": "-110",
        "handle": 0,
-       "bets": 0
+       "bets": 25
       }
      ]
     }
@@ -241,15 +433,15 @@
      "sides": [
       {
        "label": "Lamar",
-       "odds": "-900",
-       "handle": 32,
-       "bets": 50
+       "odds": "-650",
+       "handle": 92,
+       "bets": 90
       },
       {
        "label": "East Texas A&M",
-       "odds": "+600",
-       "handle": 68,
-       "bets": 50
+       "odds": "+470",
+       "handle": 8,
+       "bets": 10
       }
      ]
     },
@@ -257,16 +449,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Lamar -11.5",
-       "odds": "-104",
-       "handle": 0,
-       "bets": 33
+       "label": "Lamar -10.5",
+       "odds": "-113",
+       "handle": 14,
+       "bets": 54
       },
       {
-       "label": "East Texas A&M +11.5",
-       "odds": "-116",
-       "handle": 100,
-       "bets": 67
+       "label": "East Texas A&M +10.5",
+       "odds": "-107",
+       "handle": 86,
+       "bets": 46
       }
      ]
     },
@@ -275,14 +467,188 @@
      "sides": [
       {
        "label": "Over 151.5",
-       "odds": "-113",
-       "handle": 100,
-       "bets": 67
+       "odds": "-111",
+       "handle": 97,
+       "bets": 29
       },
       {
        "label": "Under 151.5",
-       "odds": "-107",
+       "odds": "-109",
+       "handle": 3,
+       "bets": 71
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Pennsylvania @ Lafayette",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Lafayette",
+       "odds": "+145",
        "handle": 0,
+       "bets": 5
+      },
+      {
+       "label": "Pennsylvania",
+       "odds": "-175",
+       "handle": 100,
+       "bets": 95
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Pennsylvania -3.5",
+       "odds": "-116",
+       "handle": 88,
+       "bets": 59
+      },
+      {
+       "label": "Lafayette +3.5",
+       "odds": "-104",
+       "handle": 12,
+       "bets": 41
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 151.5",
+       "odds": "-108",
+       "handle": 100,
+       "bets": 88
+      },
+      {
+       "label": "Under 151.5",
+       "odds": "-112",
+       "handle": 0,
+       "bets": 13
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Houston Christian @ SE Louisiana",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "SE Louisiana",
+       "odds": "+100",
+       "handle": 57,
+       "bets": 35
+      },
+      {
+       "label": "Houston Christian",
+       "odds": "-120",
+       "handle": 43,
+       "bets": 65
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Houston Christian -1.5",
+       "odds": "-114",
+       "handle": 84,
+       "bets": 44
+      },
+      {
+       "label": "SE Louisiana +1.5",
+       "odds": "-106",
+       "handle": 16,
+       "bets": 56
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 140.5",
+       "odds": "-108",
+       "handle": 95,
+       "bets": 86
+      },
+      {
+       "label": "Under 140.5",
+       "odds": "-112",
+       "handle": 5,
+       "bets": 14
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Fairleigh Dickinson @ Fordham",
+   "start": "Mon 12/7 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Fordham",
+       "odds": "-2800",
+       "handle": 83,
+       "bets": 92
+      },
+      {
+       "label": "Fairleigh Dickinson",
+       "odds": "+1300",
+       "handle": 17,
+       "bets": 8
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Fordham -17.5",
+       "odds": "-102",
+       "handle": 64,
+       "bets": 46
+      },
+      {
+       "label": "Fairleigh Dickinson +17.5",
+       "odds": "-118",
+       "handle": 36,
+       "bets": 54
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 139.5",
+       "odds": "-114",
+       "handle": 21,
+       "bets": 67
+      },
+      {
+       "label": "Under 139.5",
+       "odds": "-106",
+       "handle": 79,
        "bets": 33
       }
      ]
@@ -299,15 +665,15 @@
      "sides": [
       {
        "label": "Coppin State",
-       "odds": "+105",
-       "handle": 30,
-       "bets": 44
+       "odds": "+114",
+       "handle": 20,
+       "bets": 32
       },
       {
        "label": "Mercyhurst",
-       "odds": "-125",
-       "handle": 70,
-       "bets": 56
+       "odds": "-135",
+       "handle": 80,
+       "bets": 68
       }
      ]
     },
@@ -315,16 +681,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Mercyhurst -1.5",
-       "odds": "+100",
-       "handle": 0,
-       "bets": 0
+       "label": "Mercyhurst -2.5",
+       "odds": "-106",
+       "handle": 1,
+       "bets": 30
       },
       {
-       "label": "Coppin State +1.5",
-       "odds": "-121",
-       "handle": 100,
-       "bets": 100
+       "label": "Coppin State +2.5",
+       "odds": "-114",
+       "handle": 99,
+       "bets": 70
       }
      ]
     },
@@ -333,189 +699,15 @@
      "sides": [
       {
        "label": "Over 129.5",
-       "odds": "-110",
-       "handle": 50,
-       "bets": 50
+       "odds": "-114",
+       "handle": 1,
+       "bets": 33
       },
       {
        "label": "Under 129.5",
-       "odds": "-110",
-       "handle": 50,
-       "bets": 50
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Pennsylvania @ Lafayette",
-   "start": "Mon 12/7 \u00b7 7:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Lafayette",
-       "odds": "+150",
-       "handle": 0,
-       "bets": 0
-      },
-      {
-       "label": "Pennsylvania",
-       "odds": "-180",
-       "handle": 100,
-       "bets": 100
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Pennsylvania -4.5",
-       "odds": "-109",
-       "handle": 100,
+       "odds": "-106",
+       "handle": 99,
        "bets": 67
-      },
-      {
-       "label": "Lafayette +4.5",
-       "odds": "-111",
-       "handle": 0,
-       "bets": 33
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 150.5",
-       "odds": "-107",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Under 150.5",
-       "odds": "-113",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Alabama A&M @ Mississippi State",
-   "start": "Mon 12/7 \u00b7 7:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Mississippi State",
-       "odds": "-10000",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Alabama A&M",
-       "odds": "+3000",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Mississippi State -26.5",
-       "odds": "-109",
-       "handle": 14,
-       "bets": 50
-      },
-      {
-       "label": "Alabama A&M +26.5",
-       "odds": "-111",
-       "handle": 86,
-       "bets": 50
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 145.5",
-       "odds": "-105",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Under 145.5",
-       "odds": "-115",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Fairleigh Dickinson @ Fordham",
-   "start": "Mon 12/7 \u00b7 7:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Fordham",
-       "odds": "-1800",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Fairleigh Dickinson",
-       "odds": "+1000",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Fordham -15.5",
-       "odds": "-113",
-       "handle": 92,
-       "bets": 56
-      },
-      {
-       "label": "Fairleigh Dickinson +15.5",
-       "odds": "-107",
-       "handle": 8,
-       "bets": 44
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 139.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Under 139.5",
-       "odds": "-110",
-       "handle": 0,
-       "bets": 0
       }
      ]
     }
@@ -531,15 +723,15 @@
      "sides": [
       {
        "label": "Seton Hall",
-       "odds": "-50000",
-       "handle": 100,
-       "bets": 100
+       "odds": "-20000",
+       "handle": 4,
+       "bets": 75
       },
       {
        "label": "NJIT",
-       "odds": "+4000",
-       "handle": 0,
-       "bets": 0
+       "odds": "+3500",
+       "handle": 96,
+       "bets": 25
       }
      ]
     },
@@ -547,16 +739,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Seton Hall -26.5",
-       "odds": "-110",
-       "handle": 1,
-       "bets": 43
+       "label": "Seton Hall -25.5",
+       "odds": "-106",
+       "handle": 39,
+       "bets": 38
       },
       {
-       "label": "NJIT +26.5",
-       "odds": "-110",
-       "handle": 99,
-       "bets": 57
+       "label": "NJIT +25.5",
+       "odds": "-114",
+       "handle": 61,
+       "bets": 62
       }
      ]
     },
@@ -566,14 +758,14 @@
       {
        "label": "Over 136.5",
        "odds": "-110",
-       "handle": 0,
-       "bets": 33
+       "handle": 2,
+       "bets": 63
       },
       {
        "label": "Under 136.5",
        "odds": "-110",
-       "handle": 100,
-       "bets": 67
+       "handle": 98,
+       "bets": 38
       }
      ]
     }
@@ -581,23 +773,23 @@
   },
   {
    "league": "NCAAB",
-   "matchup": "Houston Christian @ SE Louisiana",
+   "matchup": "Alabama A&M @ Mississippi State",
    "start": "Mon 12/7 \u00b7 7:00 PM ET",
    "markets": [
     {
      "name": "Moneyline",
      "sides": [
       {
-       "label": "SE Louisiana",
-       "odds": "+114",
-       "handle": 99,
-       "bets": 67
+       "label": "Mississippi State",
+       "odds": "-9000",
+       "handle": 27,
+       "bets": 90
       },
       {
-       "label": "Houston Christian",
-       "odds": "-135",
-       "handle": 1,
-       "bets": 33
+       "label": "Alabama A&M",
+       "odds": "+2500",
+       "handle": 73,
+       "bets": 10
       }
      ]
     },
@@ -605,16 +797,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Houston Christian -2.5",
-       "odds": "-112",
-       "handle": 0,
-       "bets": 0
+       "label": "Mississippi State -25.5",
+       "odds": "-114",
+       "handle": 34,
+       "bets": 53
       },
       {
-       "label": "SE Louisiana +2.5",
-       "odds": "-108",
-       "handle": 100,
-       "bets": 100
+       "label": "Alabama A&M +25.5",
+       "odds": "-106",
+       "handle": 66,
+       "bets": 47
       }
      ]
     },
@@ -622,16 +814,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 139.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
+       "label": "Over 145.5",
+       "odds": "-106",
+       "handle": 98,
+       "bets": 57
       },
       {
-       "label": "Under 139.5",
-       "odds": "-110",
-       "handle": 0,
-       "bets": 0
+       "label": "Under 145.5",
+       "odds": "-114",
+       "handle": 2,
+       "bets": 43
       }
      ]
     }
@@ -646,16 +838,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "VCU -31.5",
-       "odds": "-106",
-       "handle": 2,
-       "bets": 60
+       "label": "VCU -30.5",
+       "odds": "-104",
+       "handle": 44,
+       "bets": 70
       },
       {
-       "label": "NC Central +31.5",
-       "odds": "-114",
-       "handle": 98,
-       "bets": 40
+       "label": "NC Central +30.5",
+       "odds": "-116",
+       "handle": 56,
+       "bets": 30
       }
      ]
     },
@@ -664,14 +856,72 @@
      "sides": [
       {
        "label": "Over 140.5",
-       "odds": "-110",
-       "handle": 0,
+       "odds": "-113",
+       "handle": 16,
        "bets": 50
       },
       {
        "label": "Under 140.5",
+       "odds": "-107",
+       "handle": 84,
+       "bets": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Florida Gulf Coast @ Loyola Marymount",
+   "start": "Mon 12/7 \u00b7 7:30 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Loyola Marymount",
+       "odds": "-325",
+       "handle": 69,
+       "bets": 89
+      },
+      {
+       "label": "Florida Gulf Coast",
+       "odds": "+260",
+       "handle": 31,
+       "bets": 11
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Loyola Marymount -7.5",
        "odds": "-110",
-       "handle": 100,
+       "handle": 40,
+       "bets": 53
+      },
+      {
+       "label": "Florida Gulf Coast +7.5",
+       "odds": "-110",
+       "handle": 60,
+       "bets": 47
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 146.5",
+       "odds": "-105",
+       "handle": 86,
+       "bets": 50
+      },
+      {
+       "label": "Under 146.5",
+       "odds": "-115",
+       "handle": 14,
        "bets": 50
       }
      ]
@@ -689,14 +939,14 @@
       {
        "label": "McNeese",
        "odds": "-2800",
-       "handle": 100,
-       "bets": 100
+       "handle": 68,
+       "bets": 90
       },
       {
        "label": "Incarnate Word",
        "odds": "+1300",
-       "handle": 0,
-       "bets": 0
+       "handle": 32,
+       "bets": 10
       }
      ]
     },
@@ -704,16 +954,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "McNeese -18.5",
-       "odds": "-111",
-       "handle": 0,
-       "bets": 44
+       "label": "McNeese -17.5",
+       "odds": "-110",
+       "handle": 11,
+       "bets": 53
       },
       {
-       "label": "Incarnate Word +18.5",
-       "odds": "-109",
-       "handle": 100,
-       "bets": 56
+       "label": "Incarnate Word +17.5",
+       "odds": "-110",
+       "handle": 89,
+       "bets": 48
       }
      ]
     },
@@ -721,74 +971,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 141.5",
-       "odds": "-108",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Under 141.5",
-       "odds": "-112",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Florida Gulf Coast @ Loyola Marymount",
-   "start": "Mon 12/7 \u00b7 7:30 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Loyola Marymount",
-       "odds": "-410",
-       "handle": 29,
-       "bets": 67
-      },
-      {
-       "label": "Florida Gulf Coast",
-       "odds": "+320",
-       "handle": 71,
+       "label": "Over 144.5",
+       "odds": "-105",
+       "handle": 76,
        "bets": 33
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Loyola Marymount -7.5",
-       "odds": "-112",
-       "handle": 100,
-       "bets": 100
       },
       {
-       "label": "Florida Gulf Coast +7.5",
-       "odds": "-108",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 145.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Under 145.5",
-       "odds": "-110",
-       "handle": 0,
-       "bets": 0
+       "label": "Under 144.5",
+       "odds": "-115",
+       "handle": 24,
+       "bets": 67
       }
      ]
     }
@@ -800,19 +992,36 @@
    "start": "Mon 12/7 \u00b7 7:30 PM ET",
    "markets": [
     {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "New Orleans",
+       "odds": "+136",
+       "handle": 5,
+       "bets": 22
+      },
+      {
+       "label": "A&M-Corpus Christi",
+       "odds": "-162",
+       "handle": 95,
+       "bets": 78
+      }
+     ]
+    },
+    {
      "name": "Spread",
      "sides": [
       {
        "label": "A&M-Corpus Christi -3.5",
-       "odds": "-110",
-       "handle": 0,
-       "bets": 33
+       "odds": "-111",
+       "handle": 65,
+       "bets": 45
       },
       {
        "label": "New Orleans +3.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 67
+       "odds": "-109",
+       "handle": 35,
+       "bets": 55
       }
      ]
     },
@@ -821,15 +1030,15 @@
      "sides": [
       {
        "label": "Over 146.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
+       "odds": "-111",
+       "handle": 98,
+       "bets": 89
       },
       {
        "label": "Under 146.5",
-       "odds": "-110",
-       "handle": 0,
-       "bets": 0
+       "odds": "-108",
+       "handle": 2,
+       "bets": 11
       }
      ]
     }
@@ -845,13 +1054,13 @@
      "sides": [
       {
        "label": "Ole Miss",
-       "odds": "-5000",
+       "odds": "-4500",
        "handle": 100,
        "bets": 100
       },
       {
        "label": "William & Mary",
-       "odds": "+1800",
+       "odds": "+1700",
        "handle": 0,
        "bets": 0
       }
@@ -862,15 +1071,15 @@
      "sides": [
       {
        "label": "Ole Miss -21.5",
-       "odds": "-115",
-       "handle": 92,
-       "bets": 64
+       "odds": "-110",
+       "handle": 74,
+       "bets": 49
       },
       {
        "label": "William & Mary +21.5",
-       "odds": "-105",
-       "handle": 8,
-       "bets": 36
+       "odds": "-110",
+       "handle": 26,
+       "bets": 51
       }
      ]
     },
@@ -878,16 +1087,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 157.5",
-       "odds": "-115",
-       "handle": 12,
-       "bets": 50
+       "label": "Over 155.5",
+       "odds": "-112",
+       "handle": 75,
+       "bets": 29
       },
       {
-       "label": "Under 157.5",
-       "odds": "-105",
-       "handle": 88,
-       "bets": 50
+       "label": "Under 155.5",
+       "odds": "-108",
+       "handle": 25,
+       "bets": 71
       }
      ]
     }
@@ -903,13 +1112,13 @@
      "sides": [
       {
        "label": "Oklahoma",
-       "odds": "-10000",
+       "odds": "-9000",
        "handle": 100,
        "bets": 100
       },
       {
        "label": "Alabama State",
-       "odds": "+3000",
+       "odds": "+2500",
        "handle": 0,
        "bets": 0
       }
@@ -919,16 +1128,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Oklahoma -25.5",
-       "odds": "-108",
-       "handle": 2,
-       "bets": 50
+       "label": "Oklahoma -24.5",
+       "odds": "-112",
+       "handle": 62,
+       "bets": 33
       },
       {
-       "label": "Alabama State +25.5",
-       "odds": "-111",
-       "handle": 98,
-       "bets": 50
+       "label": "Alabama State +24.5",
+       "odds": "-108",
+       "handle": 38,
+       "bets": 68
       }
      ]
     },
@@ -937,15 +1146,15 @@
      "sides": [
       {
        "label": "Over 140.5",
-       "odds": "-116",
-       "handle": 2,
-       "bets": 50
+       "odds": "-114",
+       "handle": 98,
+       "bets": 80
       },
       {
        "label": "Under 140.5",
-       "odds": "-105",
-       "handle": 98,
-       "bets": 50
+       "odds": "-107",
+       "handle": 2,
+       "bets": 20
       }
      ]
     }
