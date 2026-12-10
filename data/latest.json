@@ -1,83 +1,107 @@
 {
- "updated": "2026-12-08T20:37:48.802012-06:00",
+ "updated": "2026-12-09T23:43:22.627694-06:00",
  "counts": {
   "NFL": 0,
-  "NCAAF": 1,
+  "NCAAF": 4,
   "NBA": 0,
-  "NCAAB": 4
+  "NCAAB": 15
  },
  "signals": [
   {
    "league": "NCAAB",
-   "matchup": "Long Beach State @ San Jose State",
-   "start": "Tue 12/8 \u00b7 10:05 PM ET",
+   "matchup": "Southern Miss @ McNeese",
+   "start": "Thu 12/10 \u00b7 7:30 PM ET",
    "market": "Total",
-   "side": "Under 145.5",
-   "odds": "-111",
-   "bets": 38,
-   "handle": 96,
-   "gap": 58,
+   "side": "Under 151.5",
+   "odds": "-110",
+   "bets": 25,
+   "handle": 97,
+   "gap": 72,
    "tier": "Strong"
   },
   {
    "league": "NCAAB",
-   "matchup": "USC @ San Diego",
-   "start": "Tue 12/8 \u00b7 9:40 PM ET",
-   "market": "Total",
-   "side": "Under 148.5",
-   "odds": "-113",
-   "bets": 38,
-   "handle": 92,
-   "gap": 54,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Long Beach State @ San Jose State",
-   "start": "Tue 12/8 \u00b7 10:05 PM ET",
+   "matchup": "Mount Saint Marys @ Coppin State",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
    "market": "Spread",
-   "side": "Long Beach State +7.5",
-   "odds": "-106",
-   "bets": 37,
-   "handle": 84,
-   "gap": 47,
+   "side": "Mount Saint Marys -1.5",
+   "odds": "-104",
+   "bets": 33,
+   "handle": 98,
+   "gap": 65,
    "tier": "Strong"
   },
   {
-   "league": "NCAAF",
-   "matchup": "Army @ Navy",
-   "start": "Sat 12/12 \u00b7 3:00 PM ET",
+   "league": "NCAAB",
+   "matchup": "Iowa State @ Iowa",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
    "market": "Total",
-   "side": "Under 37.5",
-   "odds": "-118",
-   "bets": 43,
-   "handle": 77,
+   "side": "Under 133.5",
+   "odds": "-114",
+   "bets": 33,
+   "handle": 97,
+   "gap": 64,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Lamar @ Portland",
+   "start": "Thu 12/10 \u00b7 2:00 PM ET",
+   "market": "Total",
+   "side": "Over 161.5",
+   "odds": "-110",
+   "bets": 40,
+   "handle": 100,
+   "gap": 60,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Vermont @ Merrimack",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "market": "Moneyline",
+   "side": "Vermont",
+   "odds": "+156",
+   "bets": 25,
+   "handle": 84,
+   "gap": 59,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Lamar @ Portland",
+   "start": "Thu 12/10 \u00b7 2:00 PM ET",
+   "market": "Moneyline",
+   "side": "Portland",
+   "odds": "-110",
+   "bets": 44,
+   "handle": 99,
+   "gap": 55,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Loyola Chicago @ Howard",
+   "start": "Thu 12/10 \u00b7 8:00 PM ET",
+   "market": "Moneyline",
+   "side": "Howard",
+   "odds": "+109",
+   "bets": 20,
+   "handle": 54,
    "gap": 34,
    "tier": "Strong"
   },
   {
    "league": "NCAAB",
-   "matchup": "USC @ San Diego",
-   "start": "Tue 12/8 \u00b7 9:40 PM ET",
-   "market": "Spread",
-   "side": "San Diego +11.5",
-   "odds": "-113",
+   "matchup": "Iowa State @ Iowa",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "market": "Moneyline",
+   "side": "Iowa",
+   "odds": "+102",
    "bets": 33,
-   "handle": 58,
-   "gap": 25,
+   "handle": 61,
+   "gap": 28,
    "tier": "Strong"
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Southern Utah @ Washington",
-   "start": "Tue 12/8 \u00b7 10:05 PM ET",
-   "market": "Total",
-   "side": "Under 148.5",
-   "odds": "-115",
-   "bets": 40,
-   "handle": 58,
-   "gap": 18,
-   "tier": "Solid"
   }
  ],
  "games": [
@@ -91,15 +115,15 @@
      "sides": [
       {
        "label": "Navy",
-       "odds": "-125",
-       "handle": 44,
-       "bets": 47
+       "odds": "-135",
+       "handle": 47,
+       "bets": 48
       },
       {
        "label": "Army",
-       "odds": "+105",
-       "handle": 56,
-       "bets": 53
+       "odds": "+114",
+       "handle": 53,
+       "bets": 52
       }
      ]
     },
@@ -108,14 +132,14 @@
      "sides": [
       {
        "label": "Navy -2.5",
-       "odds": "-105",
-       "handle": 32,
+       "odds": "-115",
+       "handle": 18,
        "bets": 46
       },
       {
        "label": "Army +2.5",
-       "odds": "-115",
-       "handle": 68,
+       "odds": "-105",
+       "handle": 82,
        "bets": 54
       }
      ]
@@ -126,38 +150,38 @@
       {
        "label": "Over 37.5",
        "odds": "-102",
-       "handle": 23,
-       "bets": 57
+       "handle": 53,
+       "bets": 58
       },
       {
        "label": "Under 37.5",
        "odds": "-118",
-       "handle": 77,
-       "bets": 43
+       "handle": 47,
+       "bets": 42
       }
      ]
     }
    ]
   },
   {
-   "league": "NCAAB",
-   "matchup": "USC @ San Diego",
-   "start": "Tue 12/8 \u00b7 9:40 PM ET",
+   "league": "NCAAF",
+   "matchup": "Kennesaw State @ Tulsa",
+   "start": "Tue 12/15 \u00b7 5:30 PM ET",
    "markets": [
     {
      "name": "Moneyline",
      "sides": [
       {
-       "label": "San Diego",
-       "odds": "+470",
-       "handle": 19,
-       "bets": 4
+       "label": "Tulsa",
+       "odds": "-290",
+       "handle": 100,
+       "bets": 100
       },
       {
-       "label": "USC",
-       "odds": "-650",
-       "handle": 81,
-       "bets": 96
+       "label": "Kennesaw State",
+       "odds": "+235",
+       "handle": 0,
+       "bets": 0
       }
      ]
     },
@@ -165,16 +189,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "USC -11.5",
-       "odds": "-107",
-       "handle": 42,
-       "bets": 67
+       "label": "Tulsa -7",
+       "odds": "-112",
+       "handle": 0,
+       "bets": 0
       },
       {
-       "label": "San Diego +11.5",
-       "odds": "-113",
-       "handle": 58,
-       "bets": 33
+       "label": "Kennesaw State +7",
+       "odds": "-108",
+       "handle": 100,
+       "bets": 100
       }
      ]
     },
@@ -182,40 +206,40 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 148.5",
-       "odds": "-107",
-       "handle": 8,
-       "bets": 63
+       "label": "Over 53.5",
+       "odds": "-110",
+       "handle": 100,
+       "bets": 100
       },
       {
-       "label": "Under 148.5",
-       "odds": "-113",
-       "handle": 92,
-       "bets": 38
+       "label": "Under 53.5",
+       "odds": "-110",
+       "handle": 0,
+       "bets": 0
       }
      ]
     }
    ]
   },
   {
-   "league": "NCAAB",
-   "matchup": "Mercer @ Arizona State",
-   "start": "Tue 12/8 \u00b7 10:00 PM ET",
+   "league": "NCAAF",
+   "matchup": "North Texas @ Buffalo",
+   "start": "Tue 12/15 \u00b7 9:00 PM ET",
    "markets": [
     {
      "name": "Moneyline",
      "sides": [
       {
-       "label": "Arizona State",
-       "odds": "-3600",
-       "handle": 69,
-       "bets": 98
+       "label": "Buffalo",
+       "odds": "+340",
+       "handle": 0,
+       "bets": 0
       },
       {
-       "label": "Mercer",
-       "odds": "+1500",
-       "handle": 31,
-       "bets": 2
+       "label": "North Texas",
+       "odds": "-440",
+       "handle": 100,
+       "bets": 100
       }
      ]
     },
@@ -223,16 +247,545 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Arizona State -19.5",
-       "odds": "-110",
-       "handle": 97,
-       "bets": 78
+       "label": "North Texas -11.5",
+       "odds": "-115",
+       "handle": 66,
+       "bets": 50
       },
       {
-       "label": "Mercer +19.5",
+       "label": "Buffalo +11.5",
+       "odds": "-105",
+       "handle": 34,
+       "bets": 50
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 57.5",
+       "odds": "-118",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Under 57.5",
+       "odds": "-102",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAF",
+   "matchup": "Fresno State @ South Alabama",
+   "start": "Wed 12/16 \u00b7 7:30 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "South Alabama",
+       "odds": "+180",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Fresno State",
+       "odds": "-218",
+       "handle": 100,
+       "bets": 100
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Fresno State -5.5",
        "odds": "-110",
+       "handle": 0,
+       "bets": 50
+      },
+      {
+       "label": "South Alabama +5.5",
+       "odds": "-110",
+       "handle": 100,
+       "bets": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Lamar @ Portland",
+   "start": "Thu 12/10 \u00b7 2:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Portland",
+       "odds": "-110",
+       "handle": 99,
+       "bets": 44
+      },
+      {
+       "label": "Lamar",
+       "odds": "-109",
+       "handle": 1,
+       "bets": 56
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Portland -1.5",
+       "odds": "-109",
+       "handle": 100,
+       "bets": 83
+      },
+      {
+       "label": "Lamar +1.5",
+       "odds": "-111",
+       "handle": 0,
+       "bets": 17
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 161.5",
+       "odds": "-110",
+       "handle": 100,
+       "bets": 40
+      },
+      {
+       "label": "Under 161.5",
+       "odds": "-110",
+       "handle": 0,
+       "bets": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Iowa State @ Iowa",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Iowa",
+       "odds": "+102",
+       "handle": 61,
+       "bets": 33
+      },
+      {
+       "label": "Iowa State",
+       "odds": "-123",
+       "handle": 39,
+       "bets": 67
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Iowa State -1.5",
+       "odds": "-111",
+       "handle": 98,
+       "bets": 80
+      },
+      {
+       "label": "Iowa +1.5",
+       "odds": "-109",
+       "handle": 2,
+       "bets": 20
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 133.5",
+       "odds": "-106",
        "handle": 3,
-       "bets": 22
+       "bets": 67
+      },
+      {
+       "label": "Under 133.5",
+       "odds": "-114",
+       "handle": 97,
+       "bets": 33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "William & Mary @ Delaware",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Delaware",
+       "odds": "+112",
+       "handle": 83,
+       "bets": 67
+      },
+      {
+       "label": "William & Mary",
+       "odds": "-135",
+       "handle": 17,
+       "bets": 33
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "William & Mary -2.5",
+       "odds": "+100",
+       "handle": 12,
+       "bets": 20
+      },
+      {
+       "label": "Delaware +2.5",
+       "odds": "-121",
+       "handle": 88,
+       "bets": 80
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 155.5",
+       "odds": "-105",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Under 155.5",
+       "odds": "-115",
+       "handle": 100,
+       "bets": 100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Vermont @ Merrimack",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Merrimack",
+       "odds": "-189",
+       "handle": 16,
+       "bets": 75
+      },
+      {
+       "label": "Vermont",
+       "odds": "+156",
+       "handle": 84,
+       "bets": 25
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Merrimack -4.5",
+       "odds": "-106",
+       "handle": 100,
+       "bets": 83
+      },
+      {
+       "label": "Vermont +4.5",
+       "odds": "-114",
+       "handle": 0,
+       "bets": 17
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 126.5",
+       "odds": "-108",
+       "handle": 36,
+       "bets": 50
+      },
+      {
+       "label": "Under 126.5",
+       "odds": "-111",
+       "handle": 64,
+       "bets": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Mount Saint Marys @ Coppin State",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Coppin State",
+       "odds": "-102",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Mount Saint Marys",
+       "odds": "-118",
+       "handle": 100,
+       "bets": 100
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Mount Saint Marys -1.5",
+       "odds": "-104",
+       "handle": 98,
+       "bets": 33
+      },
+      {
+       "label": "Coppin State +1.5",
+       "odds": "-116",
+       "handle": 2,
+       "bets": 67
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 134.5",
+       "odds": "-110",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Under 134.5",
+       "odds": "-110",
+       "handle": 100,
+       "bets": 100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Bryant @ Fordham",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Fordham",
+       "odds": "-960",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Bryant",
+       "odds": "+680",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Fordham -12.5",
+       "odds": "-112",
+       "handle": 95,
+       "bets": 50
+      },
+      {
+       "label": "Bryant +12.5",
+       "odds": "-107",
+       "handle": 5,
+       "bets": 50
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 138.5",
+       "odds": "-111",
+       "handle": 74,
+       "bets": 67
+      },
+      {
+       "label": "Under 138.5",
+       "odds": "-108",
+       "handle": 26,
+       "bets": 33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Long Beach State @ Illinois State",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Illinois State",
+       "odds": "-1280",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Long Beach State",
+       "odds": "+850",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Illinois State -14.5",
+       "odds": "-111",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Long Beach State +14.5",
+       "odds": "-108",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 141.5",
+       "odds": "-106",
+       "handle": 76,
+       "bets": 67
+      },
+      {
+       "label": "Under 141.5",
+       "odds": "-114",
+       "handle": 24,
+       "bets": 33
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "MD Eastern Shore @ Virginia Tech",
+   "start": "Thu 12/10 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Virginia Tech -36.5",
+       "odds": "-108",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "MD Eastern Shore +36.5",
+       "odds": "-111",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 132.5",
+       "odds": "-108",
+       "handle": 27,
+       "bets": 33
+      },
+      {
+       "label": "Under 132.5",
+       "odds": "-112",
+       "handle": 73,
+       "bets": 67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Southern Miss @ McNeese",
+   "start": "Thu 12/10 \u00b7 7:30 PM ET",
+   "markets": [
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "McNeese -11.5",
+       "odds": "-110",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Southern Miss +11.5",
+       "odds": "-110",
+       "handle": 0,
+       "bets": 0
       }
      ]
     },
@@ -241,15 +794,15 @@
      "sides": [
       {
        "label": "Over 151.5",
-       "odds": "-106",
-       "handle": 6,
-       "bets": 43
+       "odds": "-110",
+       "handle": 3,
+       "bets": 75
       },
       {
        "label": "Under 151.5",
-       "odds": "-114",
-       "handle": 94,
-       "bets": 57
+       "odds": "-110",
+       "handle": 97,
+       "bets": 25
       }
      ]
     }
@@ -257,23 +810,23 @@
   },
   {
    "league": "NCAAB",
-   "matchup": "Long Beach State @ San Jose State",
-   "start": "Tue 12/8 \u00b7 10:05 PM ET",
+   "matchup": "Air Force @ Austin Peay",
+   "start": "Thu 12/10 \u00b7 8:00 PM ET",
    "markets": [
     {
      "name": "Moneyline",
      "sides": [
       {
-       "label": "San Jose State",
-       "odds": "-395",
-       "handle": 71,
-       "bets": 92
+       "label": "Austin Peay",
+       "odds": "-308",
+       "handle": 51,
+       "bets": 82
       },
       {
-       "label": "Long Beach State",
-       "odds": "+310",
-       "handle": 29,
-       "bets": 8
+       "label": "Air Force",
+       "odds": "+248",
+       "handle": 49,
+       "bets": 18
       }
      ]
     },
@@ -281,16 +834,115 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "San Jose State -7.5",
-       "odds": "-114",
-       "handle": 16,
-       "bets": 63
+       "label": "Austin Peay -7.5",
+       "odds": "-109",
+       "handle": 100,
+       "bets": 100
       },
       {
-       "label": "Long Beach State +7.5",
-       "odds": "-106",
-       "handle": 84,
-       "bets": 37
+       "label": "Air Force +7.5",
+       "odds": "-111",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 165.5",
+       "odds": "-107",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Under 165.5",
+       "odds": "-113",
+       "handle": 100,
+       "bets": 100
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Nicholls State @ Rice",
+   "start": "Thu 12/10 \u00b7 8:00 PM ET",
+   "markets": [
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Rice -11.5",
+       "odds": "-108",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Nicholls State +11.5",
+       "odds": "-112",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 147.5",
+       "odds": "-112",
+       "handle": 25,
+       "bets": 33
+      },
+      {
+       "label": "Under 147.5",
+       "odds": "-108",
+       "handle": 75,
+       "bets": 67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Loyola Chicago @ Howard",
+   "start": "Thu 12/10 \u00b7 8:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Howard",
+       "odds": "+109",
+       "handle": 54,
+       "bets": 20
+      },
+      {
+       "label": "Loyola Chicago",
+       "odds": "-131",
+       "handle": 46,
+       "bets": 80
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Loyola Chicago -1.5",
+       "odds": "-111",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Howard +1.5",
+       "odds": "-108",
+       "handle": 100,
+       "bets": 100
       }
      ]
     },
@@ -299,15 +951,15 @@
      "sides": [
       {
        "label": "Over 145.5",
-       "odds": "-109",
-       "handle": 4,
-       "bets": 62
+       "odds": "-112",
+       "handle": 100,
+       "bets": 100
       },
       {
        "label": "Under 145.5",
-       "odds": "-111",
-       "handle": 96,
-       "bets": 38
+       "odds": "-108",
+       "handle": 0,
+       "bets": 0
       }
      ]
     }
@@ -315,40 +967,23 @@
   },
   {
    "league": "NCAAB",
-   "matchup": "Southern Utah @ Washington",
-   "start": "Tue 12/8 \u00b7 10:05 PM ET",
+   "matchup": "UNC Asheville @ Saint Thomas MN",
+   "start": "Thu 12/10 \u00b7 8:00 PM ET",
    "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Washington",
-       "odds": "-2800",
-       "handle": 100,
-       "bets": 98
-      },
-      {
-       "label": "Southern Utah",
-       "odds": "+1300",
-       "handle": 0,
-       "bets": 2
-      }
-     ]
-    },
     {
      "name": "Spread",
      "sides": [
       {
-       "label": "Washington -18.5",
-       "odds": "-109",
-       "handle": 66,
-       "bets": 67
+       "label": "Saint Thomas MN -11.5",
+       "odds": "-115",
+       "handle": 0,
+       "bets": 0
       },
       {
-       "label": "Southern Utah +18.5",
-       "odds": "-111",
-       "handle": 34,
-       "bets": 33
+       "label": "UNC Asheville +11.5",
+       "odds": "-105",
+       "handle": 100,
+       "bets": 100
       }
      ]
     },
@@ -356,16 +991,132 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 148.5",
-       "odds": "-105",
-       "handle": 42,
-       "bets": 60
+       "label": "Over 151.5",
+       "odds": "-108",
+       "handle": 27,
+       "bets": 33
       },
       {
-       "label": "Under 148.5",
-       "odds": "-115",
-       "handle": 58,
-       "bets": 40
+       "label": "Under 151.5",
+       "odds": "-112",
+       "handle": 73,
+       "bets": 67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Cal State Fullerton @ Idaho State",
+   "start": "Thu 12/10 \u00b7 9:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Idaho State",
+       "odds": "+108",
+       "handle": 1,
+       "bets": 17
+      },
+      {
+       "label": "Cal State Fullerton",
+       "odds": "-131",
+       "handle": 99,
+       "bets": 83
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Cal State Fullerton -1.5",
+       "odds": "-119",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Idaho State +1.5",
+       "odds": "-102",
+       "handle": 100,
+       "bets": 100
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 166.5",
+       "odds": "-107",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Under 166.5",
+       "odds": "-113",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "SE Louisiana @ California",
+   "start": "Thu 12/10 \u00b7 10:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "California",
+       "odds": "-3200",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "SE Louisiana",
+       "odds": "+1660",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "California -20.5",
+       "odds": "-114",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "SE Louisiana +20.5",
+       "odds": "-106",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 143.5",
+       "odds": "-110",
+       "handle": 74,
+       "bets": 67
+      },
+      {
+       "label": "Under 143.5",
+       "odds": "-110",
+       "handle": 26,
+       "bets": 33
       }
      ]
     }
