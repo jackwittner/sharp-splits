@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:43:22.627694-06:00",
+ "updated": "2026-12-10T00:53:46.167812-06:00",
  "counts": {
   "NFL": 0,
   "NCAAF": 4,
@@ -62,33 +62,9 @@
    "market": "Moneyline",
    "side": "Vermont",
    "odds": "+156",
-   "bets": 25,
-   "handle": 84,
-   "gap": 59,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Lamar @ Portland",
-   "start": "Thu 12/10 \u00b7 2:00 PM ET",
-   "market": "Moneyline",
-   "side": "Portland",
-   "odds": "-110",
-   "bets": 44,
-   "handle": 99,
-   "gap": 55,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Loyola Chicago @ Howard",
-   "start": "Thu 12/10 \u00b7 8:00 PM ET",
-   "market": "Moneyline",
-   "side": "Howard",
-   "odds": "+109",
    "bets": 20,
-   "handle": 54,
-   "gap": 34,
+   "handle": 75,
+   "gap": 55,
    "tier": "Strong"
   },
   {
@@ -98,8 +74,8 @@
    "market": "Moneyline",
    "side": "Iowa",
    "odds": "+102",
-   "bets": 33,
-   "handle": 61,
+   "bets": 31,
+   "handle": 59,
    "gap": 28,
    "tier": "Strong"
   }
@@ -133,13 +109,13 @@
       {
        "label": "Navy -2.5",
        "odds": "-115",
-       "handle": 18,
+       "handle": 17,
        "bets": 46
       },
       {
        "label": "Army +2.5",
        "odds": "-105",
-       "handle": 82,
+       "handle": 83,
        "bets": 54
       }
      ]
@@ -332,13 +308,13 @@
        "label": "Portland",
        "odds": "-110",
        "handle": 99,
-       "bets": 44
+       "bets": 58
       },
       {
        "label": "Lamar",
        "odds": "-109",
        "handle": 1,
-       "bets": 56
+       "bets": 42
       }
      ]
     },
@@ -349,13 +325,13 @@
        "label": "Portland -1.5",
        "odds": "-109",
        "handle": 100,
-       "bets": 83
+       "bets": 88
       },
       {
        "label": "Lamar +1.5",
        "odds": "-111",
        "handle": 0,
-       "bets": 17
+       "bets": 13
       }
      ]
     },
@@ -389,14 +365,14 @@
       {
        "label": "Iowa",
        "odds": "+102",
-       "handle": 61,
-       "bets": 33
+       "handle": 59,
+       "bets": 31
       },
       {
        "label": "Iowa State",
        "odds": "-123",
-       "handle": 39,
-       "bets": 67
+       "handle": 41,
+       "bets": 69
       }
      ]
     },
@@ -447,14 +423,14 @@
       {
        "label": "Delaware",
        "odds": "+112",
-       "handle": 83,
-       "bets": 67
+       "handle": 84,
+       "bets": 69
       },
       {
        "label": "William & Mary",
        "odds": "-135",
-       "handle": 17,
-       "bets": 33
+       "handle": 16,
+       "bets": 31
       }
      ]
     },
@@ -505,14 +481,14 @@
       {
        "label": "Merrimack",
        "odds": "-189",
-       "handle": 16,
-       "bets": 75
+       "handle": 25,
+       "bets": 80
       },
       {
        "label": "Vermont",
        "odds": "+156",
-       "handle": 84,
-       "bets": 25
+       "handle": 75,
+       "bets": 20
       }
      ]
     },
@@ -918,14 +894,14 @@
       {
        "label": "Howard",
        "odds": "+109",
-       "handle": 54,
-       "bets": 20
+       "handle": 47,
+       "bets": 17
       },
       {
        "label": "Loyola Chicago",
        "odds": "-131",
-       "handle": 46,
-       "bets": 80
+       "handle": 53,
+       "bets": 83
       }
      ]
     },
@@ -1018,13 +994,13 @@
        "label": "Idaho State",
        "odds": "+108",
        "handle": 1,
-       "bets": 17
+       "bets": 14
       },
       {
        "label": "Cal State Fullerton",
        "odds": "-131",
        "handle": 99,
-       "bets": 83
+       "bets": 86
       }
      ]
     },
@@ -1109,14 +1085,14 @@
       {
        "label": "Over 143.5",
        "odds": "-110",
-       "handle": 74,
-       "bets": 67
+       "handle": 98,
+       "bets": 75
       },
       {
        "label": "Under 143.5",
        "odds": "-110",
-       "handle": 26,
-       "bets": 33
+       "handle": 2,
+       "bets": 25
       }
      ]
     }
