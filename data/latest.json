@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:38:05.526023-06:00",
+ "updated": "2026-12-11T02:32:27.947015-06:00",
  "counts": {
   "NFL": 0,
   "NCAAF": 4,
@@ -38,20 +38,8 @@
    "market": "Moneyline",
    "side": "Denver",
    "odds": "+106",
-   "bets": 33,
+   "bets": 35,
    "handle": 94,
-   "gap": 61,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "UNC Greensboro @ NC State",
-   "start": "Fri 12/11 \u00b7 7:00 PM ET",
-   "market": "Moneyline",
-   "side": "UNC Greensboro",
-   "odds": "+2500",
-   "bets": 29,
-   "handle": 88,
    "gap": 59,
    "tier": "Strong"
   },
@@ -65,6 +53,18 @@
    "bets": 33,
    "handle": 90,
    "gap": 57,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "UNC Greensboro @ NC State",
+   "start": "Fri 12/11 \u00b7 7:00 PM ET",
+   "market": "Moneyline",
+   "side": "UNC Greensboro",
+   "odds": "+2500",
+   "bets": 38,
+   "handle": 91,
+   "gap": 53,
    "tier": "Strong"
   },
   {
@@ -93,6 +93,18 @@
   },
   {
    "league": "NCAAB",
+   "matchup": "Wichita State @ Kansas State",
+   "start": "Fri 12/11 \u00b7 8:30 PM ET",
+   "market": "Moneyline",
+   "side": "Kansas State",
+   "odds": "+245",
+   "bets": 7,
+   "handle": 56,
+   "gap": 49,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
    "matchup": "Army @ Columbia",
    "start": "Fri 12/11 \u00b7 7:00 PM ET",
    "market": "Total",
@@ -110,9 +122,9 @@
    "market": "Moneyline",
    "side": "Western Illinois",
    "odds": "+573",
-   "bets": 17,
+   "bets": 14,
    "handle": 59,
-   "gap": 42,
+   "gap": 45,
    "tier": "Strong"
   },
   {
@@ -134,9 +146,9 @@
    "market": "Spread",
    "side": "Montana State +14.5",
    "odds": "-115",
-   "bets": 40,
-   "handle": 72,
-   "gap": 32,
+   "bets": 33,
+   "handle": 58,
+   "gap": 25,
    "tier": "Strong"
   },
   {
@@ -146,9 +158,9 @@
    "market": "Moneyline",
    "side": "Memphis",
    "odds": "-132",
-   "bets": 45,
-   "handle": 70,
-   "gap": 25,
+   "bets": 46,
+   "handle": 69,
+   "gap": 23,
    "tier": "Strong"
   },
   {
@@ -392,13 +404,13 @@
        "label": "UTSA",
        "odds": "-128",
        "handle": 6,
-       "bets": 67
+       "bets": 65
       },
       {
        "label": "Denver",
        "odds": "+106",
        "handle": 94,
-       "bets": 33
+       "bets": 35
       }
      ]
     },
@@ -449,14 +461,14 @@
       {
        "label": "NC State",
        "odds": "-6400",
-       "handle": 12,
-       "bets": 71
+       "handle": 9,
+       "bets": 63
       },
       {
        "label": "UNC Greensboro",
        "odds": "+2500",
-       "handle": 88,
-       "bets": 29
+       "handle": 91,
+       "bets": 38
       }
      ]
     },
@@ -508,13 +520,13 @@
        "label": "Western Illinois",
        "odds": "+573",
        "handle": 59,
-       "bets": 17
+       "bets": 14
       },
       {
        "label": "Tennessee State",
        "odds": "-780",
        "handle": 41,
-       "bets": 83
+       "bets": 86
       }
      ]
     },
@@ -723,13 +735,13 @@
        "label": "Tennessee -2.5",
        "odds": "-108",
        "handle": 98,
-       "bets": 71
+       "bets": 82
       },
       {
        "label": "Purdue +2.5",
        "odds": "-112",
        "handle": 2,
-       "bets": 29
+       "bets": 18
       }
      ]
     },
@@ -763,14 +775,14 @@
       {
        "label": "Memphis",
        "odds": "-132",
-       "handle": 70,
-       "bets": 45
+       "handle": 69,
+       "bets": 46
       },
       {
        "label": "Grand Canyon",
        "odds": "+109",
-       "handle": 30,
-       "bets": 55
+       "handle": 31,
+       "bets": 54
       }
      ]
     },
@@ -779,13 +791,13 @@
      "sides": [
       {
        "label": "Memphis -1.5",
-       "odds": "-111",
+       "odds": "-115",
        "handle": 100,
        "bets": 77
       },
       {
        "label": "Grand Canyon +1.5",
-       "odds": "-109",
+       "odds": "-105",
        "handle": 0,
        "bets": 23
       }
@@ -796,13 +808,13 @@
      "sides": [
       {
        "label": "Over 160.5",
-       "odds": "-107",
+       "odds": "-111",
        "handle": 100,
        "bets": 100
       },
       {
        "label": "Under 160.5",
-       "odds": "-113",
+       "odds": "-108",
        "handle": 0,
        "bets": 0
       }
@@ -821,14 +833,14 @@
       {
        "label": "Colorado State",
        "odds": "-110",
-       "handle": 23,
-       "bets": 27
+       "handle": 2,
+       "bets": 29
       },
       {
        "label": "Wyoming",
        "odds": "-110",
-       "handle": 77,
-       "bets": 73
+       "handle": 98,
+       "bets": 71
       }
      ]
     },
@@ -879,14 +891,14 @@
       {
        "label": "Kansas State",
        "odds": "+245",
-       "handle": 0,
-       "bets": 0
+       "handle": 56,
+       "bets": 7
       },
       {
        "label": "Wichita State",
        "odds": "-304",
-       "handle": 100,
-       "bets": 100
+       "handle": 44,
+       "bets": 93
       }
      ]
     },
@@ -937,14 +949,14 @@
       {
        "label": "Oregon State -12.5",
        "odds": "-113",
-       "handle": 29,
-       "bets": 33
+       "handle": 39,
+       "bets": 43
       },
       {
        "label": "Lamar +12.5",
        "odds": "-107",
-       "handle": 71,
-       "bets": 67
+       "handle": 61,
+       "bets": 57
       }
      ]
     },
@@ -952,14 +964,14 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 166.5",
-       "odds": "-110",
+       "label": "Over 165.5",
+       "odds": "-107",
        "handle": 1,
        "bets": 17
       },
       {
-       "label": "Under 166.5",
-       "odds": "-110",
+       "label": "Under 165.5",
+       "odds": "-113",
        "handle": 99,
        "bets": 83
       }
@@ -1094,14 +1106,14 @@
       {
        "label": "San Diego State -14.5",
        "odds": "-105",
-       "handle": 28,
-       "bets": 60
+       "handle": 42,
+       "bets": 67
       },
       {
        "label": "Montana State +14.5",
        "odds": "-115",
-       "handle": 72,
-       "bets": 40
+       "handle": 58,
+       "bets": 33
       }
      ]
     },
