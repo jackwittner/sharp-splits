@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:23:25.290417-06:00",
+ "updated": "2026-12-16T02:04:00.513248-06:00",
  "counts": {
   "NFL": 1,
   "NCAAF": 12,
@@ -21,26 +21,14 @@
   },
   {
    "league": "NCAAB",
-   "matchup": "UT Martin @ Penn State",
-   "start": "Wed 12/16 \u00b7 6:30 PM ET",
-   "market": "Moneyline",
-   "side": "UT Martin",
-   "odds": "+272",
-   "bets": 25,
-   "handle": 90,
-   "gap": 65,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "UNC Asheville @ Queens NC",
-   "start": "Wed 12/16 \u00b7 7:00 PM ET",
-   "market": "Moneyline",
-   "side": "UNC Asheville",
-   "odds": "+324",
-   "bets": 17,
-   "handle": 82,
-   "gap": 65,
+   "matchup": "ULM @ Louisiana",
+   "start": "Wed 12/16 \u00b7 8:00 PM ET",
+   "market": "Spread",
+   "side": "Louisiana -8.5",
+   "odds": "-112",
+   "bets": 33,
+   "handle": 93,
+   "gap": 60,
    "tier": "Strong"
   },
   {
@@ -50,9 +38,33 @@
    "market": "Moneyline",
    "side": "Boise State",
    "odds": "+750",
-   "bets": 20,
+   "bets": 21,
    "handle": 80,
-   "gap": 60,
+   "gap": 59,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "UT Martin @ Penn State",
+   "start": "Wed 12/16 \u00b7 6:30 PM ET",
+   "market": "Moneyline",
+   "side": "UT Martin",
+   "odds": "+272",
+   "bets": 22,
+   "handle": 81,
+   "gap": 59,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Memphis @ Texas",
+   "start": "Wed 12/16 \u00b7 9:00 PM ET",
+   "market": "Total",
+   "side": "Under 161.5",
+   "odds": "-112",
+   "bets": 33,
+   "handle": 83,
+   "gap": 50,
    "tier": "Strong"
   },
   {
@@ -81,14 +93,14 @@
   },
   {
    "league": "NCAAB",
-   "matchup": "Memphis @ Texas",
-   "start": "Wed 12/16 \u00b7 9:00 PM ET",
-   "market": "Total",
-   "side": "Under 161.5",
-   "odds": "-112",
-   "bets": 40,
-   "handle": 87,
-   "gap": 47,
+   "matchup": "Saint Peters @ Rutgers",
+   "start": "Wed 12/16 \u00b7 6:30 PM ET",
+   "market": "Spread",
+   "side": "Saint Peters +22.5",
+   "odds": "-115",
+   "bets": 25,
+   "handle": 70,
+   "gap": 45,
    "tier": "Strong"
   },
   {
@@ -101,6 +113,18 @@
    "bets": 33,
    "handle": 78,
    "gap": 45,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "UNC Asheville @ Queens NC",
+   "start": "Wed 12/16 \u00b7 7:00 PM ET",
+   "market": "Moneyline",
+   "side": "UNC Asheville",
+   "odds": "+324",
+   "bets": 14,
+   "handle": 58,
+   "gap": 44,
    "tier": "Strong"
   },
   {
@@ -134,9 +158,21 @@
    "market": "Moneyline",
    "side": "South Florida",
    "odds": "+257",
-   "bets": 25,
-   "handle": 53,
-   "gap": 28,
+   "bets": 40,
+   "handle": 69,
+   "gap": 29,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Ohio @ Ball State",
+   "start": "Wed 12/16 \u00b7 7:00 PM ET",
+   "market": "Moneyline",
+   "side": "Ball State",
+   "odds": "+165",
+   "bets": 44,
+   "handle": 70,
+   "gap": 26,
    "tier": "Strong"
   },
   {
@@ -263,14 +299,14 @@
       {
        "label": "Fresno State -4",
        "odds": "-110",
-       "handle": 21,
-       "bets": 34
+       "handle": 20,
+       "bets": 33
       },
       {
        "label": "South Alabama +4",
        "odds": "-110",
-       "handle": 79,
-       "bets": 66
+       "handle": 80,
+       "bets": 67
       }
      ]
     },
@@ -537,13 +573,13 @@
        "label": "Texas",
        "odds": "-1200",
        "handle": 20,
-       "bets": 80
+       "bets": 79
       },
       {
        "label": "Boise State",
        "odds": "+750",
        "handle": 80,
-       "bets": 20
+       "bets": 21
       }
      ]
     },
@@ -942,14 +978,14 @@
       {
        "label": "NO Pelicans",
        "odds": "+199",
-       "handle": 0,
-       "bets": 7
+       "handle": 1,
+       "bets": 11
       },
       {
        "label": "NY Knicks",
        "odds": "-242",
-       "handle": 100,
-       "bets": 93
+       "handle": 99,
+       "bets": 89
       }
      ]
     },
@@ -1082,14 +1118,14 @@
       {
        "label": "Penn State",
        "odds": "-340",
-       "handle": 10,
-       "bets": 75
+       "handle": 19,
+       "bets": 78
       },
       {
        "label": "UT Martin",
        "odds": "+272",
-       "handle": 90,
-       "bets": 25
+       "handle": 81,
+       "bets": 22
       }
      ]
     },
@@ -1157,14 +1193,14 @@
       {
        "label": "Rutgers -22.5",
        "odds": "-106",
-       "handle": 100,
-       "bets": 100
+       "handle": 30,
+       "bets": 75
       },
       {
        "label": "Saint Peters +22.5",
        "odds": "-115",
-       "handle": 0,
-       "bets": 0
+       "handle": 70,
+       "bets": 25
       }
      ]
     },
@@ -1271,6 +1307,47 @@
   },
   {
    "league": "NCAAB",
+   "matchup": "Oakland @ Toledo",
+   "start": "Wed 12/16 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Toledo",
+       "odds": "-227",
+       "handle": 86,
+       "bets": 90
+      },
+      {
+       "label": "Oakland",
+       "odds": "+186",
+       "handle": 14,
+       "bets": 10
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Toledo -5.5",
+       "odds": "-105",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Oakland +5.5",
+       "odds": "-115",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
    "matchup": "Georgia State @ James Madison",
    "start": "Wed 12/16 \u00b7 7:00 PM ET",
    "markets": [
@@ -1329,47 +1406,6 @@
   },
   {
    "league": "NCAAB",
-   "matchup": "Oakland @ Toledo",
-   "start": "Wed 12/16 \u00b7 7:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Toledo",
-       "odds": "-227",
-       "handle": 76,
-       "bets": 88
-      },
-      {
-       "label": "Oakland",
-       "odds": "+186",
-       "handle": 24,
-       "bets": 13
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Toledo -5.5",
-       "odds": "-105",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Oakland +5.5",
-       "odds": "-115",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
    "matchup": "Ohio @ Ball State",
    "start": "Wed 12/16 \u00b7 7:00 PM ET",
    "markets": [
@@ -1378,15 +1414,15 @@
      "sides": [
       {
        "label": "Ball State",
-       "odds": "+159",
-       "handle": 80,
-       "bets": 50
+       "odds": "+165",
+       "handle": 70,
+       "bets": 44
       },
       {
        "label": "Ohio",
-       "odds": "-193",
-       "handle": 20,
-       "bets": 50
+       "odds": "-201",
+       "handle": 30,
+       "bets": 56
       }
      ]
     },
@@ -1420,14 +1456,14 @@
       {
        "label": "Queens NC",
        "odds": "-412",
-       "handle": 18,
-       "bets": 83
+       "handle": 42,
+       "bets": 86
       },
       {
        "label": "UNC Asheville",
        "odds": "+324",
-       "handle": 82,
-       "bets": 17
+       "handle": 58,
+       "bets": 14
       }
      ]
     },
@@ -1575,6 +1611,47 @@
   },
   {
    "league": "NCAAB",
+   "matchup": "Miami OH @ Bowling Green",
+   "start": "Wed 12/16 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Bowling Green",
+       "odds": "+110",
+       "handle": 29,
+       "bets": 33
+      },
+      {
+       "label": "Miami OH",
+       "odds": "-133",
+       "handle": 71,
+       "bets": 67
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Miami OH -1.5",
+       "odds": "-117",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Bowling Green +1.5",
+       "odds": "-104",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
    "matchup": "USC Upstate @ Butler",
    "start": "Wed 12/16 \u00b7 7:00 PM ET",
    "markets": [
@@ -1600,13 +1677,13 @@
      "sides": [
       {
        "label": "Over 155.5",
-       "odds": "-111",
+       "odds": "-110",
        "handle": 100,
        "bets": 100
       },
       {
        "label": "Under 155.5",
-       "odds": "-109",
+       "odds": "-110",
        "handle": 0,
        "bets": 0
       }
@@ -1674,47 +1751,6 @@
   },
   {
    "league": "NCAAB",
-   "matchup": "Miami OH @ Bowling Green",
-   "start": "Wed 12/16 \u00b7 7:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Bowling Green",
-       "odds": "+110",
-       "handle": 45,
-       "bets": 40
-      },
-      {
-       "label": "Miami OH",
-       "odds": "-133",
-       "handle": 55,
-       "bets": 60
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Miami OH -1.5",
-       "odds": "-117",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Bowling Green +1.5",
-       "odds": "-104",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
    "matchup": "Stetson @ Wright State",
    "start": "Wed 12/16 \u00b7 7:00 PM ET",
    "markets": [
@@ -1766,6 +1802,30 @@
        "odds": "-110",
        "handle": 0,
        "bets": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Alabama @ South Florida",
+   "start": "Wed 12/16 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "South Florida",
+       "odds": "+257",
+       "handle": 69,
+       "bets": 40
+      },
+      {
+       "label": "Alabama",
+       "odds": "-320",
+       "handle": 31,
+       "bets": 60
       }
      ]
     }
@@ -1831,30 +1891,6 @@
        "odds": "+2300",
        "handle": 0,
        "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Alabama @ South Florida",
-   "start": "Wed 12/16 \u00b7 7:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "South Florida",
-       "odds": "+257",
-       "handle": 53,
-       "bets": 25
-      },
-      {
-       "label": "Alabama",
-       "odds": "-320",
-       "handle": 47,
-       "bets": 75
       }
      ]
     }
@@ -2173,6 +2209,64 @@
   },
   {
    "league": "NCAAB",
+   "matchup": "South Alabama @ Arkansas State",
+   "start": "Wed 12/16 \u00b7 8:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Arkansas State",
+       "odds": "-290",
+       "handle": 87,
+       "bets": 50
+      },
+      {
+       "label": "South Alabama",
+       "odds": "+234",
+       "handle": 13,
+       "bets": 50
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Arkansas State -6.5",
+       "odds": "-112",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "South Alabama +6.5",
+       "odds": "-108",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 159.5",
+       "odds": "-105",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Under 159.5",
+       "odds": "-115",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
    "matchup": "Oral Roberts @ Oklahoma State",
    "start": "Wed 12/16 \u00b7 8:00 PM ET",
    "markets": [
@@ -2231,40 +2325,23 @@
   },
   {
    "league": "NCAAB",
-   "matchup": "South Alabama @ Arkansas State",
+   "matchup": "ULM @ Louisiana",
    "start": "Wed 12/16 \u00b7 8:00 PM ET",
    "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Arkansas State",
-       "odds": "-290",
-       "handle": 0,
-       "bets": 0
-      },
-      {
-       "label": "South Alabama",
-       "odds": "+234",
-       "handle": 100,
-       "bets": 100
-      }
-     ]
-    },
     {
      "name": "Spread",
      "sides": [
       {
-       "label": "Arkansas State -6.5",
+       "label": "Louisiana -8.5",
        "odds": "-112",
-       "handle": 100,
-       "bets": 100
+       "handle": 93,
+       "bets": 33
       },
       {
-       "label": "South Alabama +6.5",
+       "label": "ULM +8.5",
        "odds": "-108",
-       "handle": 0,
-       "bets": 0
+       "handle": 7,
+       "bets": 67
       }
      ]
     },
@@ -2272,16 +2349,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 159.5",
-       "odds": "-105",
-       "handle": 100,
-       "bets": 100
+       "label": "Over 134.5",
+       "odds": "-115",
+       "handle": 40,
+       "bets": 50
       },
       {
-       "label": "Under 159.5",
-       "odds": "-115",
-       "handle": 0,
-       "bets": 0
+       "label": "Under 134.5",
+       "odds": "-105",
+       "handle": 60,
+       "bets": 50
       }
      ]
     }
@@ -2313,57 +2390,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 158.5",
-       "odds": "-110",
+       "label": "Over 157.5",
+       "odds": "-114",
        "handle": 0,
        "bets": 0
       },
       {
-       "label": "Under 158.5",
-       "odds": "-110",
+       "label": "Under 157.5",
+       "odds": "-106",
        "handle": 100,
        "bets": 100
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "ULM @ Louisiana",
-   "start": "Wed 12/16 \u00b7 8:00 PM ET",
-   "markets": [
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Louisiana -8.5",
-       "odds": "-112",
-       "handle": 95,
-       "bets": 50
-      },
-      {
-       "label": "ULM +8.5",
-       "odds": "-108",
-       "handle": 5,
-       "bets": 50
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 134.5",
-       "odds": "-115",
-       "handle": 40,
-       "bets": 50
-      },
-      {
-       "label": "Under 134.5",
-       "odds": "-105",
-       "handle": 60,
-       "bets": 50
       }
      ]
     }
@@ -2396,13 +2432,13 @@
      "sides": [
       {
        "label": "Northwestern -16.5",
-       "odds": "-102",
+       "odds": "-110",
        "handle": 100,
        "bets": 100
       },
       {
        "label": "Mercyhurst +16.5",
-       "odds": "-118",
+       "odds": "-110",
        "handle": 0,
        "bets": 0
       }
@@ -2556,6 +2592,23 @@
    "start": "Wed 12/16 \u00b7 8:30 PM ET",
    "markets": [
     {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Louisiana Tech -2.5",
+       "odds": "-114",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Troy +2.5",
+       "odds": "-106",
+       "handle": 100,
+       "bets": 100
+      }
+     ]
+    },
+    {
      "name": "Total",
      "sides": [
       {
@@ -2626,14 +2679,14 @@
       {
        "label": "Texas",
        "odds": "-1260",
-       "handle": 100,
-       "bets": 100
+       "handle": 93,
+       "bets": 80
       },
       {
        "label": "Memphis",
        "odds": "+840",
-       "handle": 0,
-       "bets": 0
+       "handle": 7,
+       "bets": 20
       }
      ]
     },
@@ -2643,14 +2696,14 @@
       {
        "label": "Texas -15.5",
        "odds": "-113",
-       "handle": 0,
-       "bets": 33
+       "handle": 1,
+       "bets": 40
       },
       {
        "label": "Memphis +15.5",
        "odds": "-107",
-       "handle": 100,
-       "bets": 67
+       "handle": 99,
+       "bets": 60
       }
      ]
     },
@@ -2660,14 +2713,14 @@
       {
        "label": "Over 161.5",
        "odds": "-108",
-       "handle": 13,
-       "bets": 60
+       "handle": 17,
+       "bets": 67
       },
       {
        "label": "Under 161.5",
        "odds": "-112",
-       "handle": 87,
-       "bets": 40
+       "handle": 83,
+       "bets": 33
       }
      ]
     }
@@ -2759,14 +2812,14 @@
       {
        "label": "Utah -11.5",
        "odds": "-107",
-       "handle": 100,
-       "bets": 100
+       "handle": 67,
+       "bets": 50
       },
       {
        "label": "Portland +11.5",
        "odds": "-113",
-       "handle": 0,
-       "bets": 0
+       "handle": 33,
+       "bets": 50
       }
      ]
     },
