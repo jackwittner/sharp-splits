@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T00:19:36.424758-06:00",
+ "updated": "2026-12-20T13:20:20.468201-06:00",
  "counts": {
   "NFL": 0,
   "NCAAF": 16,
   "NBA": 1,
-  "NCAAB": 31
+  "NCAAB": 17
  },
  "signals": [
   {
@@ -26,21 +26,45 @@
    "market": "Total",
    "side": "Under 49.5",
    "odds": "-108",
-   "bets": 18,
-   "handle": 96,
+   "bets": 17,
+   "handle": 95,
    "gap": 78,
    "tier": "Strong"
   },
   {
+   "league": "NCAAF",
+   "matchup": "Delaware @ Miami OH",
+   "start": "Tue 12/22 \u00b7 1:30 PM ET",
+   "market": "Total",
+   "side": "Under 55.5",
+   "odds": "-108",
+   "bets": 18,
+   "handle": 93,
+   "gap": 75,
+   "tier": "Strong"
+  },
+  {
    "league": "NCAAB",
-   "matchup": "Delaware @ Bryant",
-   "start": "Sun 12/20 \u00b7 1:00 PM ET",
-   "market": "Moneyline",
-   "side": "Bryant",
-   "odds": "+106",
-   "bets": 12,
-   "handle": 89,
-   "gap": 77,
+   "matchup": "Nevada @ Loyola Chicago",
+   "start": "Sun 12/20 \u00b7 8:30 PM ET",
+   "market": "Total",
+   "side": "Under 141.5",
+   "odds": "-109",
+   "bets": 25,
+   "handle": 95,
+   "gap": 70,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAF",
+   "matchup": "San Diego State @ UNLV",
+   "start": "Thu 12/24 \u00b7 7:00 PM ET",
+   "market": "Total",
+   "side": "Under 51.5",
+   "odds": "-120",
+   "bets": 31,
+   "handle": 99,
+   "gap": 68,
    "tier": "Strong"
   },
   {
@@ -61,22 +85,22 @@
    "start": "Sun 12/20 \u00b7 7:30 PM ET",
    "market": "Moneyline",
    "side": "Missouri",
-   "odds": "+1660",
-   "bets": 9,
-   "handle": 77,
-   "gap": 68,
+   "odds": "+1540",
+   "bets": 7,
+   "handle": 73,
+   "gap": 66,
    "tier": "Strong"
   },
   {
-   "league": "NCAAF",
-   "matchup": "San Diego State @ UNLV",
-   "start": "Thu 12/24 \u00b7 7:00 PM ET",
+   "league": "NCAAB",
+   "matchup": "Marist @ Tennessee",
+   "start": "Sun 12/20 \u00b7 4:00 PM ET",
    "market": "Total",
-   "side": "Under 51.5",
-   "odds": "-120",
-   "bets": 36,
-   "handle": 98,
-   "gap": 62,
+   "side": "Under 131.5",
+   "odds": "-111",
+   "bets": 33,
+   "handle": 94,
+   "gap": 61,
    "tier": "Strong"
   },
   {
@@ -85,9 +109,33 @@
    "start": "Tue 12/22 \u00b7 1:30 PM ET",
    "market": "Moneyline",
    "side": "Delaware",
-   "odds": "-148",
-   "bets": 43,
-   "handle": 97,
+   "odds": "-142",
+   "bets": 41,
+   "handle": 95,
+   "gap": 54,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Portland State @ Oregon",
+   "start": "Sun 12/20 \u00b7 4:30 PM ET",
+   "market": "Spread",
+   "side": "Portland State +13.5",
+   "odds": "-105",
+   "bets": 40,
+   "handle": 94,
+   "gap": 54,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Colorado State @ Florida Atlantic",
+   "start": "Sun 12/20 \u00b7 6:00 PM ET",
+   "market": "Spread",
+   "side": "Colorado State -4.5",
+   "odds": "-117",
+   "bets": 45,
+   "handle": 99,
    "gap": 54,
    "tier": "Strong"
   },
@@ -98,21 +146,21 @@
    "market": "Spread",
    "side": "James Madison -5.5",
    "odds": "-108",
-   "bets": 43,
+   "bets": 44,
    "handle": 97,
-   "gap": 54,
+   "gap": 53,
    "tier": "Strong"
   },
   {
    "league": "NCAAB",
-   "matchup": "Siena @ Colgate",
-   "start": "Sun 12/20 \u00b7 12:00 PM ET",
+   "matchup": "Jackson State @ Saint Louis",
+   "start": "Sun 12/20 \u00b7 3:00 PM ET",
    "market": "Total",
-   "side": "Over 160.5",
-   "odds": "-113",
-   "bets": 25,
-   "handle": 77,
-   "gap": 52,
+   "side": "Over 156.5",
+   "odds": "-107",
+   "bets": 33,
+   "handle": 81,
+   "gap": 48,
    "tier": "Strong"
   },
   {
@@ -122,21 +170,21 @@
    "market": "Moneyline",
    "side": "Minnesota",
    "odds": "+136",
-   "bets": 25,
+   "bets": 27,
    "handle": 74,
-   "gap": 49,
+   "gap": 47,
    "tier": "Strong"
   },
   {
    "league": "NCAAB",
-   "matchup": "UConn @ Virginia",
-   "start": "Sun 12/20 \u00b7 3:00 PM ET",
-   "market": "Moneyline",
-   "side": "UConn",
-   "odds": "-166",
-   "bets": 18,
-   "handle": 56,
-   "gap": 38,
+   "matchup": "Northern Kentucky @ Harvard",
+   "start": "Sun 12/20 \u00b7 4:00 PM ET",
+   "market": "Spread",
+   "side": "Harvard -7.5",
+   "odds": "-108",
+   "bets": 46,
+   "handle": 90,
+   "gap": 44,
    "tier": "Strong"
   },
   {
@@ -146,20 +194,8 @@
    "market": "Spread",
    "side": "UConn -3.5",
    "odds": "-113",
-   "bets": 23,
-   "handle": 53,
-   "gap": 30,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Army @ Rutgers",
-   "start": "Sun 12/20 \u00b7 12:00 PM ET",
-   "market": "Spread",
-   "side": "Army +22.5",
-   "odds": "-116",
-   "bets": 33,
-   "handle": 59,
+   "bets": 37,
+   "handle": 63,
    "gap": 26,
    "tier": "Strong"
   },
@@ -176,14 +212,26 @@
    "tier": "Strong"
   },
   {
+   "league": "NCAAB",
+   "matchup": "Northern Kentucky @ Harvard",
+   "start": "Sun 12/20 \u00b7 4:00 PM ET",
+   "market": "Moneyline",
+   "side": "Northern Kentucky",
+   "odds": "+247",
+   "bets": 41,
+   "handle": 64,
+   "gap": 23,
+   "tier": "Strong"
+  },
+  {
    "league": "NCAAF",
    "matchup": "Western Michigan @ Texas State",
    "start": "Mon 12/21 \u00b7 2:30 PM ET",
    "market": "Spread",
    "side": "Texas State -13.5",
    "odds": "-112",
-   "bets": 47,
-   "handle": 60,
+   "bets": 49,
+   "handle": 62,
    "gap": 13,
    "tier": "Solid"
   },
@@ -191,24 +239,12 @@
    "league": "NBA",
    "matchup": "SA Spurs @ NO Pelicans",
    "start": "Sun 12/20 \u00b7 7:10 PM ET",
-   "market": "Total",
-   "side": "Under 225.5",
-   "odds": "-107",
+   "market": "Spread",
+   "side": "NO Pelicans +10.5",
+   "odds": "-112",
    "bets": 43,
-   "handle": 56,
-   "gap": 13,
-   "tier": "Solid"
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Boston University @ UMass Lowell",
-   "start": "Sun 12/20 \u00b7 1:00 PM ET",
-   "market": "Moneyline",
-   "side": "Boston University",
-   "odds": "-121",
-   "bets": 40,
    "handle": 53,
-   "gap": 13,
+   "gap": 10,
    "tier": "Solid"
   }
  ],
@@ -225,13 +261,13 @@
        "label": "Middle Tennessee",
        "odds": "+220",
        "handle": 22,
-       "bets": 9
+       "bets": 10
       },
       {
        "label": "Appalachian State",
        "odds": "-270",
        "handle": 78,
-       "bets": 91
+       "bets": 90
       }
      ]
     },
@@ -241,14 +277,14 @@
       {
        "label": "Appalachian State -7",
        "odds": "-115",
-       "handle": 85,
-       "bets": 65
+       "handle": 83,
+       "bets": 67
       },
       {
        "label": "Middle Tennessee +7",
        "odds": "-105",
-       "handle": 15,
-       "bets": 35
+       "handle": 17,
+       "bets": 33
       }
      ]
     },
@@ -259,13 +295,13 @@
        "label": "Over 51.5",
        "odds": "-115",
        "handle": 100,
-       "bets": 93
+       "bets": 94
       },
       {
        "label": "Under 51.5",
        "odds": "-105",
        "handle": 0,
-       "bets": 7
+       "bets": 6
       }
      ]
     }
@@ -281,15 +317,15 @@
      "sides": [
       {
        "label": "Texas State",
-       "odds": "-500",
+       "odds": "-520",
        "handle": 79,
-       "bets": 91
+       "bets": 92
       },
       {
        "label": "Western Michigan",
-       "odds": "+380",
+       "odds": "+390",
        "handle": 21,
-       "bets": 9
+       "bets": 8
       }
      ]
     },
@@ -299,14 +335,14 @@
       {
        "label": "Texas State -13.5",
        "odds": "-112",
-       "handle": 60,
-       "bets": 47
+       "handle": 62,
+       "bets": 49
       },
       {
        "label": "Western Michigan +13.5",
        "odds": "-108",
-       "handle": 40,
-       "bets": 53
+       "handle": 38,
+       "bets": 51
       }
      ]
     },
@@ -316,14 +352,14 @@
       {
        "label": "Over 56.5",
        "odds": "-112",
-       "handle": 91,
-       "bets": 79
+       "handle": 90,
+       "bets": 76
       },
       {
        "label": "Under 56.5",
        "odds": "-108",
-       "handle": 9,
-       "bets": 21
+       "handle": 10,
+       "bets": 24
       }
      ]
     }
@@ -339,15 +375,15 @@
      "sides": [
       {
        "label": "Miami OH",
-       "odds": "+124",
-       "handle": 3,
-       "bets": 57
+       "odds": "+120",
+       "handle": 5,
+       "bets": 59
       },
       {
        "label": "Delaware",
-       "odds": "-148",
-       "handle": 97,
-       "bets": 43
+       "odds": "-142",
+       "handle": 95,
+       "bets": 41
       }
      ]
     },
@@ -355,14 +391,14 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Delaware -3",
-       "odds": "-102",
+       "label": "Delaware -2.5",
+       "odds": "-118",
        "handle": 51,
        "bets": 57
       },
       {
-       "label": "Miami OH +3",
-       "odds": "-118",
+       "label": "Miami OH +2.5",
+       "odds": "-102",
        "handle": 49,
        "bets": 43
       }
@@ -374,14 +410,14 @@
       {
        "label": "Over 55.5",
        "odds": "-112",
-       "handle": 78,
-       "bets": 90
+       "handle": 7,
+       "bets": 82
       },
       {
        "label": "Under 55.5",
        "odds": "-108",
-       "handle": 22,
-       "bets": 10
+       "handle": 93,
+       "bets": 18
       }
      ]
     }
@@ -399,13 +435,13 @@
        "label": "Georgia Southern",
        "odds": "-425",
        "handle": 56,
-       "bets": 91
+       "bets": 92
       },
       {
        "label": "Toledo",
        "odds": "+330",
        "handle": 44,
-       "bets": 9
+       "bets": 8
       }
      ]
     },
@@ -416,13 +452,13 @@
        "label": "Georgia Southern -10.5",
        "odds": "-112",
        "handle": 50,
-       "bets": 36
+       "bets": 35
       },
       {
        "label": "Toledo +10.5",
        "odds": "-108",
        "handle": 50,
-       "bets": 64
+       "bets": 65
       }
      ]
     },
@@ -432,14 +468,14 @@
       {
        "label": "Over 53.5",
        "odds": "-110",
-       "handle": 97,
-       "bets": 86
+       "handle": 96,
+       "bets": 80
       },
       {
        "label": "Under 53.5",
        "odds": "-110",
-       "handle": 3,
-       "bets": 14
+       "handle": 4,
+       "bets": 20
       }
      ]
     }
@@ -457,13 +493,13 @@
        "label": "Washington",
        "odds": "-325",
        "handle": 88,
-       "bets": 95
+       "bets": 94
       },
       {
        "label": "Arizona State",
        "odds": "+260",
        "handle": 12,
-       "bets": 5
+       "bets": 6
       }
      ]
     },
@@ -471,16 +507,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Washington -9.5",
-       "odds": "-108",
-       "handle": 77,
-       "bets": 61
+       "label": "Washington -8.5",
+       "odds": "-112",
+       "handle": 78,
+       "bets": 63
       },
       {
-       "label": "Arizona State +9.5",
-       "odds": "-112",
-       "handle": 23,
-       "bets": 39
+       "label": "Arizona State +8.5",
+       "odds": "-108",
+       "handle": 22,
+       "bets": 37
       }
      ]
     },
@@ -490,14 +526,14 @@
       {
        "label": "Over 49.5",
        "odds": "-112",
-       "handle": 4,
-       "bets": 82
+       "handle": 5,
+       "bets": 83
       },
       {
        "label": "Under 49.5",
        "odds": "-108",
-       "handle": 96,
-       "bets": 18
+       "handle": 95,
+       "bets": 17
       }
      ]
     }
@@ -515,13 +551,13 @@
        "label": "Jacksonville State",
        "odds": "+130",
        "handle": 10,
-       "bets": 37
+       "bets": 35
       },
       {
        "label": "Louisiana",
        "odds": "-155",
        "handle": 90,
-       "bets": 63
+       "bets": 65
       }
      ]
     },
@@ -549,13 +585,13 @@
        "label": "Over 48.5",
        "odds": "-115",
        "handle": 100,
-       "bets": 88
+       "bets": 89
       },
       {
        "label": "Under 48.5",
        "odds": "-105",
        "handle": 0,
-       "bets": 13
+       "bets": 11
       }
      ]
     }
@@ -572,14 +608,14 @@
       {
        "label": "Air Force",
        "odds": "-355",
-       "handle": 88,
-       "bets": 90
+       "handle": 89,
+       "bets": 91
       },
       {
        "label": "UTSA",
        "odds": "+280",
-       "handle": 12,
-       "bets": 10
+       "handle": 11,
+       "bets": 9
       }
      ]
     },
@@ -587,14 +623,14 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Air Force -9.5",
-       "odds": "-112",
+       "label": "Air Force -10",
+       "odds": "-108",
        "handle": 100,
        "bets": 58
       },
       {
-       "label": "UTSA +9.5",
-       "odds": "-108",
+       "label": "UTSA +10",
+       "odds": "-112",
        "handle": 0,
        "bets": 42
       }
@@ -631,13 +667,13 @@
        "label": "Oregon State",
        "odds": "-125",
        "handle": 81,
-       "bets": 81
+       "bets": 82
       },
       {
        "label": "Stanford",
        "odds": "+105",
        "handle": 19,
-       "bets": 19
+       "bets": 18
       }
      ]
     },
@@ -646,15 +682,15 @@
      "sides": [
       {
        "label": "Oregon State -1.5",
-       "odds": "-108",
-       "handle": 93,
-       "bets": 81
+       "odds": "-112",
+       "handle": 92,
+       "bets": 79
       },
       {
        "label": "Stanford +1.5",
-       "odds": "-112",
-       "handle": 7,
-       "bets": 19
+       "odds": "-108",
+       "handle": 8,
+       "bets": 21
       }
      ]
     },
@@ -664,14 +700,14 @@
       {
        "label": "Over 64.5",
        "odds": "-110",
-       "handle": 100,
-       "bets": 58
+       "handle": 99,
+       "bets": 57
       },
       {
        "label": "Under 64.5",
        "odds": "-110",
-       "handle": 0,
-       "bets": 42
+       "handle": 1,
+       "bets": 43
       }
      ]
     }
@@ -689,13 +725,13 @@
        "label": "New Mexico",
        "odds": "+136",
        "handle": 2,
-       "bets": 29
+       "bets": 26
       },
       {
        "label": "Liberty",
        "odds": "-162",
        "handle": 98,
-       "bets": 71
+       "bets": 74
       }
      ]
     },
@@ -705,14 +741,14 @@
       {
        "label": "Liberty -3",
        "odds": "-118",
-       "handle": 17,
-       "bets": 42
+       "handle": 25,
+       "bets": 44
       },
       {
        "label": "New Mexico +3",
        "odds": "-102",
-       "handle": 83,
-       "bets": 58
+       "handle": 75,
+       "bets": 56
       }
      ]
     },
@@ -720,16 +756,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 43.5",
-       "odds": "-115",
+       "label": "Over 44.5",
+       "odds": "-102",
        "handle": 99,
-       "bets": 89
+       "bets": 90
       },
       {
-       "label": "Under 43.5",
-       "odds": "-105",
+       "label": "Under 44.5",
+       "odds": "-118",
        "handle": 1,
-       "bets": 11
+       "bets": 10
       }
      ]
     }
@@ -745,15 +781,15 @@
      "sides": [
       {
        "label": "Tulane",
-       "odds": "+105",
+       "odds": "+110",
        "handle": 23,
-       "bets": 35
+       "bets": 33
       },
       {
        "label": "Wyoming",
-       "odds": "-125",
+       "odds": "-130",
        "handle": 77,
-       "bets": 65
+       "bets": 67
       }
      ]
     },
@@ -761,14 +797,14 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Wyoming -1.5",
-       "odds": "-115",
+       "label": "Wyoming -2.5",
+       "odds": "-102",
        "handle": 100,
        "bets": 74
       },
       {
-       "label": "Tulane +1.5",
-       "odds": "-105",
+       "label": "Tulane +2.5",
+       "odds": "-118",
        "handle": 0,
        "bets": 26
       }
@@ -780,14 +816,14 @@
       {
        "label": "Over 45.5",
        "odds": "-108",
-       "handle": 1,
-       "bets": 20
+       "handle": 21,
+       "bets": 33
       },
       {
        "label": "Under 45.5",
        "odds": "-112",
-       "handle": 99,
-       "bets": 80
+       "handle": 79,
+       "bets": 67
       }
      ]
     }
@@ -805,13 +841,13 @@
        "label": "UNLV",
        "odds": "-130",
        "handle": 97,
-       "bets": 83
+       "bets": 84
       },
       {
        "label": "San Diego State",
        "odds": "+110",
        "handle": 3,
-       "bets": 17
+       "bets": 16
       }
      ]
     },
@@ -838,14 +874,14 @@
       {
        "label": "Over 51.5",
        "odds": "+100",
-       "handle": 2,
-       "bets": 64
+       "handle": 1,
+       "bets": 69
       },
       {
        "label": "Under 51.5",
        "odds": "-120",
-       "handle": 98,
-       "bets": 36
+       "handle": 99,
+       "bets": 31
       }
      ]
     }
@@ -921,13 +957,13 @@
        "label": "Pittsburgh",
        "odds": "+170",
        "handle": 3,
-       "bets": 28
+       "bets": 26
       },
       {
        "label": "James Madison",
        "odds": "-205",
        "handle": 97,
-       "bets": 72
+       "bets": 74
       }
      ]
     },
@@ -938,13 +974,13 @@
        "label": "James Madison -5.5",
        "odds": "-108",
        "handle": 97,
-       "bets": 43
+       "bets": 44
       },
       {
        "label": "Pittsburgh +5.5",
        "odds": "-112",
        "handle": 3,
-       "bets": 57
+       "bets": 56
       }
      ]
     },
@@ -979,13 +1015,13 @@
        "label": "North Carolina",
        "odds": "-250",
        "handle": 73,
-       "bets": 94
+       "bets": 95
       },
       {
        "label": "Illinois",
        "odds": "+205",
        "handle": 27,
-       "bets": 6
+       "bets": 5
       }
      ]
     },
@@ -1037,13 +1073,13 @@
        "label": "Central Michigan",
        "odds": "+140",
        "handle": 50,
-       "bets": 31
+       "bets": 29
       },
       {
        "label": "Marshall",
        "odds": "-166",
        "handle": 50,
-       "bets": 69
+       "bets": 71
       }
      ]
     },
@@ -1095,13 +1131,13 @@
        "label": "UCF",
        "odds": "-162",
        "handle": 26,
-       "bets": 75
+       "bets": 73
       },
       {
        "label": "Minnesota",
        "odds": "+136",
        "handle": 74,
-       "bets": 25
+       "bets": 27
       }
      ]
     },
@@ -1151,15 +1187,15 @@
      "sides": [
       {
        "label": "NO Pelicans",
-       "odds": "+330",
-       "handle": 0,
-       "bets": 0
+       "odds": "+340",
+       "handle": 1,
+       "bets": 1
       },
       {
        "label": "SA Spurs",
-       "odds": "-422",
-       "handle": 100,
-       "bets": 100
+       "odds": "-436",
+       "handle": 99,
+       "bets": 99
       }
      ]
     },
@@ -1168,15 +1204,15 @@
      "sides": [
       {
        "label": "SA Spurs -10.5",
-       "odds": "-109",
-       "handle": 56,
-       "bets": 71
+       "odds": "-108",
+       "handle": 47,
+       "bets": 57
       },
       {
        "label": "NO Pelicans +10.5",
-       "odds": "-111",
-       "handle": 44,
-       "bets": 29
+       "odds": "-112",
+       "handle": 53,
+       "bets": 43
       }
      ]
     },
@@ -1185,589 +1221,15 @@
      "sides": [
       {
        "label": "Over 225.5",
-       "odds": "-113",
-       "handle": 44,
-       "bets": 57
+       "odds": "-110",
+       "handle": 85,
+       "bets": 63
       },
       {
        "label": "Under 225.5",
-       "odds": "-107",
-       "handle": 56,
-       "bets": 43
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Siena @ Colgate",
-   "start": "Sun 12/20 \u00b7 12:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Colgate",
-       "odds": "+132",
-       "handle": 0,
-       "bets": 6
-      },
-      {
-       "label": "Siena",
-       "odds": "-160",
-       "handle": 100,
-       "bets": 94
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Siena -2.5",
-       "odds": "-117",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Colgate +2.5",
-       "odds": "-103",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 160.5",
-       "odds": "-113",
-       "handle": 77,
-       "bets": 25
-      },
-      {
-       "label": "Under 160.5",
-       "odds": "-107",
-       "handle": 23,
-       "bets": 75
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "New Haven @ Boston College",
-   "start": "Sun 12/20 \u00b7 12:00 PM ET",
-   "markets": [
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Boston College -24.5",
-       "odds": "-105",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "New Haven +24.5",
-       "odds": "-115",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 127.5",
-       "odds": "-105",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Under 127.5",
-       "odds": "-115",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Army @ Rutgers",
-   "start": "Sun 12/20 \u00b7 12:00 PM ET",
-   "markets": [
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Rutgers -22.5",
-       "odds": "-104",
-       "handle": 41,
-       "bets": 67
-      },
-      {
-       "label": "Army +22.5",
-       "odds": "-116",
-       "handle": 59,
-       "bets": 33
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 150.5",
        "odds": "-110",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Under 150.5",
-       "odds": "-110",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Houston @ Florida State",
-   "start": "Sun 12/20 \u00b7 1:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Florida State",
-       "odds": "+630",
-       "handle": 12,
-       "bets": 6
-      },
-      {
-       "label": "Houston",
-       "odds": "-880",
-       "handle": 88,
-       "bets": 94
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Houston -12.5",
-       "odds": "-112",
-       "handle": 88,
-       "bets": 88
-      },
-      {
-       "label": "Florida State +12.5",
-       "odds": "-108",
-       "handle": 12,
-       "bets": 13
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 149.5",
-       "odds": "-109",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Under 149.5",
-       "odds": "-111",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Delaware @ Bryant",
-   "start": "Sun 12/20 \u00b7 1:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Bryant",
-       "odds": "+106",
-       "handle": 89,
-       "bets": 12
-      },
-      {
-       "label": "Delaware",
-       "odds": "-128",
-       "handle": 11,
-       "bets": 88
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Delaware -1.5",
-       "odds": "-113",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Bryant +1.5",
-       "odds": "-107",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Northwestern @ Oklahoma State",
-   "start": "Sun 12/20 \u00b7 1:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Oklahoma State",
-       "odds": "-1400",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Northwestern",
-       "odds": "+920",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Oklahoma State -15.5",
-       "odds": "-114",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Northwestern +15.5",
-       "odds": "-106",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Boston University @ UMass Lowell",
-   "start": "Sun 12/20 \u00b7 1:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "UMass Lowell",
-       "odds": "+100",
-       "handle": 47,
-       "bets": 60
-      },
-      {
-       "label": "Boston University",
-       "odds": "-121",
-       "handle": 53,
-       "bets": 40
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Boston University -1.5",
-       "odds": "-105",
-       "handle": 3,
-       "bets": 50
-      },
-      {
-       "label": "UMass Lowell +1.5",
-       "odds": "-115",
-       "handle": 97,
-       "bets": 50
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 139.5",
-       "odds": "-113",
-       "handle": 43,
-       "bets": 50
-      },
-      {
-       "label": "Under 139.5",
-       "odds": "-107",
-       "handle": 57,
-       "bets": 50
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Idaho State @ North Dakota State",
-   "start": "Sun 12/20 \u00b7 2:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "North Dakota State",
-       "odds": "-351",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Idaho State",
-       "odds": "+279",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "North Dakota State -7.5",
-       "odds": "-116",
-       "handle": 91,
-       "bets": 75
-      },
-      {
-       "label": "Idaho State +7.5",
-       "odds": "-104",
-       "handle": 9,
-       "bets": 25
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Central Connecticut State @ Fordham",
-   "start": "Sun 12/20 \u00b7 2:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Fordham",
-       "odds": "-2100",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Central Connecticut State",
-       "odds": "+1240",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Fordham -17.5",
-       "odds": "-103",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Central Connecticut State +17.5",
-       "odds": "-118",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Niagara @ Duquesne",
-   "start": "Sun 12/20 \u00b7 2:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Duquesne",
-       "odds": "-2100",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Niagara",
-       "odds": "+1240",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Duquesne -17.5",
-       "odds": "-105",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Niagara +17.5",
-       "odds": "-115",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Vermont @ Robert Morris",
-   "start": "Sun 12/20 \u00b7 2:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Robert Morris",
-       "odds": "+106",
-       "handle": 0,
-       "bets": 0
-      },
-      {
-       "label": "Vermont",
-       "odds": "-128",
-       "handle": 100,
-       "bets": 100
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Vermont -1.5",
-       "odds": "-110",
-       "handle": 1,
-       "bets": 50
-      },
-      {
-       "label": "Robert Morris +1.5",
-       "odds": "-110",
-       "handle": 99,
-       "bets": 50
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Gardner-Webb @ Georgia",
-   "start": "Sun 12/20 \u00b7 2:00 PM ET",
-   "markets": [
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Georgia -30.5",
-       "odds": "-108",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Gardner-Webb +30.5",
-       "odds": "-112",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Alcorn @ Minnesota",
-   "start": "Sun 12/20 \u00b7 2:00 PM ET",
-   "markets": [
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Minnesota -36.5",
-       "odds": "-107",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Alcorn +36.5",
-       "odds": "-113",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Lehigh @ FIU",
-   "start": "Sun 12/20 \u00b7 2:00 PM ET",
-   "markets": [
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "FIU -10.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "Lehigh +10.5",
-       "odds": "-110",
-       "handle": 0,
-       "bets": 0
+       "handle": 15,
+       "bets": 38
       }
      ]
     }
@@ -1783,15 +1245,15 @@
      "sides": [
       {
        "label": "Virginia",
-       "odds": "+137",
-       "handle": 44,
-       "bets": 82
+       "odds": "+147",
+       "handle": 26,
+       "bets": 48
       },
       {
        "label": "UConn",
-       "odds": "-166",
-       "handle": 56,
-       "bets": 18
+       "odds": "-178",
+       "handle": 74,
+       "bets": 52
       }
      ]
     },
@@ -1801,14 +1263,14 @@
       {
        "label": "UConn -3.5",
        "odds": "-113",
-       "handle": 53,
-       "bets": 23
+       "handle": 63,
+       "bets": 37
       },
       {
        "label": "Virginia +3.5",
        "odds": "-107",
-       "handle": 47,
-       "bets": 77
+       "handle": 37,
+       "bets": 63
       }
      ]
     },
@@ -1816,16 +1278,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 144.5",
-       "odds": "-104",
-       "handle": 0,
-       "bets": 0
+       "label": "Over 141.5",
+       "odds": "-113",
+       "handle": 100,
+       "bets": 88
       },
       {
-       "label": "Under 144.5",
-       "odds": "-116",
-       "handle": 100,
-       "bets": 100
+       "label": "Under 141.5",
+       "odds": "-107",
+       "handle": 0,
+       "bets": 13
       }
      ]
     }
@@ -1837,19 +1299,36 @@
    "start": "Sun 12/20 \u00b7 3:00 PM ET",
    "markets": [
     {
-     "name": "Spread",
+     "name": "Moneyline",
      "sides": [
       {
-       "label": "Saint Louis -30.5",
-       "odds": "-105",
+       "label": "Saint Louis",
+       "odds": "-9400",
        "handle": 100,
        "bets": 100
       },
       {
-       "label": "Jackson State +30.5",
-       "odds": "-115",
+       "label": "Jackson State",
+       "odds": "+2900",
        "handle": 0,
        "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Saint Louis -29.5",
+       "odds": "-111",
+       "handle": 2,
+       "bets": 48
+      },
+      {
+       "label": "Jackson State +29.5",
+       "odds": "-109",
+       "handle": 98,
+       "bets": 52
       }
      ]
     },
@@ -1857,16 +1336,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 158.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
+       "label": "Over 156.5",
+       "odds": "-107",
+       "handle": 81,
+       "bets": 33
       },
       {
-       "label": "Under 158.5",
-       "odds": "-109",
-       "handle": 0,
-       "bets": 0
+       "label": "Under 156.5",
+       "odds": "-114",
+       "handle": 19,
+       "bets": 67
       }
      ]
     }
@@ -1878,43 +1357,19 @@
    "start": "Sun 12/20 \u00b7 3:00 PM ET",
    "markets": [
     {
-     "name": "Spread",
+     "name": "Moneyline",
      "sides": [
       {
-       "label": "California -23.5",
-       "odds": "-111",
+       "label": "California",
+       "odds": "-10000",
        "handle": 100,
        "bets": 100
       },
       {
-       "label": "Southern University +23.5",
-       "odds": "-109",
+       "label": "Southern University",
+       "odds": "+3000",
        "handle": 0,
        "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "Northern Kentucky @ Harvard",
-   "start": "Sun 12/20 \u00b7 4:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Harvard",
-       "odds": "-281",
-       "handle": 45,
-       "bets": 38
-      },
-      {
-       "label": "Northern Kentucky",
-       "odds": "+228",
-       "handle": 55,
-       "bets": 63
       }
      ]
     },
@@ -1922,16 +1377,33 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Harvard -6.5",
-       "odds": "-110",
-       "handle": 91,
-       "bets": 75
+       "label": "California -23.5",
+       "odds": "-111",
+       "handle": 79,
+       "bets": 58
       },
       {
-       "label": "Northern Kentucky +6.5",
+       "label": "Southern University +23.5",
+       "odds": "-109",
+       "handle": 21,
+       "bets": 42
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 155.5",
+       "odds": "-109",
+       "handle": 0,
+       "bets": 0
+      },
+      {
+       "label": "Under 155.5",
        "odds": "-110",
-       "handle": 9,
-       "bets": 25
+       "handle": 100,
+       "bets": 100
       }
      ]
     }
@@ -1947,15 +1419,15 @@
      "sides": [
       {
        "label": "North Texas",
-       "odds": "-680",
-       "handle": 100,
-       "bets": 100
+       "odds": "-547",
+       "handle": 96,
+       "bets": 99
       },
       {
        "label": "Bethune-Cookman",
-       "odds": "+504",
-       "handle": 0,
-       "bets": 0
+       "odds": "+419",
+       "handle": 4,
+       "bets": 1
       }
      ]
     },
@@ -1963,16 +1435,91 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "North Texas -11.5",
-       "odds": "-109",
-       "handle": 0,
-       "bets": 0
+       "label": "North Texas -9.5",
+       "odds": "-113",
+       "handle": 71,
+       "bets": 58
       },
       {
-       "label": "Bethune-Cookman +11.5",
+       "label": "Bethune-Cookman +9.5",
+       "odds": "-107",
+       "handle": 29,
+       "bets": 42
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 142.5",
+       "odds": "-112",
+       "handle": 1,
+       "bets": 33
+      },
+      {
+       "label": "Under 142.5",
+       "odds": "-108",
+       "handle": 99,
+       "bets": 67
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Northern Kentucky @ Harvard",
+   "start": "Sun 12/20 \u00b7 4:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Harvard",
+       "odds": "-307",
+       "handle": 36,
+       "bets": 59
+      },
+      {
+       "label": "Northern Kentucky",
+       "odds": "+247",
+       "handle": 64,
+       "bets": 41
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Harvard -7.5",
+       "odds": "-108",
+       "handle": 90,
+       "bets": 46
+      },
+      {
+       "label": "Northern Kentucky +7.5",
+       "odds": "-112",
+       "handle": 10,
+       "bets": 54
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 140.5",
+       "odds": "-109",
+       "handle": 2,
+       "bets": 33
+      },
+      {
+       "label": "Under 140.5",
        "odds": "-111",
-       "handle": 100,
-       "bets": 100
+       "handle": 98,
+       "bets": 67
       }
      ]
     }
@@ -1987,16 +1534,33 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Tennessee -29.5",
-       "odds": "-107",
-       "handle": 100,
-       "bets": 100
+       "label": "Tennessee -28.5",
+       "odds": "-111",
+       "handle": 65,
+       "bets": 72
       },
       {
-       "label": "Marist +29.5",
-       "odds": "-113",
-       "handle": 0,
-       "bets": 0
+       "label": "Marist +28.5",
+       "odds": "-109",
+       "handle": 35,
+       "bets": 28
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 131.5",
+       "odds": "-109",
+       "handle": 6,
+       "bets": 67
+      },
+      {
+       "label": "Under 131.5",
+       "odds": "-111",
+       "handle": 94,
+       "bets": 33
       }
      ]
     }
@@ -2013,14 +1577,31 @@
       {
        "label": "Nebraska -33.5",
        "odds": "-109",
-       "handle": 100,
-       "bets": 100
+       "handle": 99,
+       "bets": 73
       },
       {
        "label": "Fairleigh Dickinson +33.5",
-       "odds": "-111",
-       "handle": 0,
-       "bets": 0
+       "odds": "-110",
+       "handle": 1,
+       "bets": 27
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 148.5",
+       "odds": "-114",
+       "handle": 79,
+       "bets": 60
+      },
+      {
+       "label": "Under 148.5",
+       "odds": "-106",
+       "handle": 21,
+       "bets": 40
       }
      ]
     }
@@ -2036,15 +1617,15 @@
      "sides": [
       {
        "label": "Oregon",
-       "odds": "-1100",
-       "handle": 100,
-       "bets": 100
+       "odds": "-1140",
+       "handle": 73,
+       "bets": 95
       },
       {
        "label": "Portland State",
-       "odds": "+760",
-       "handle": 0,
-       "bets": 0
+       "odds": "+780",
+       "handle": 27,
+       "bets": 5
       }
      ]
     },
@@ -2052,16 +1633,33 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Oregon -14.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
+       "label": "Oregon -13.5",
+       "odds": "-115",
+       "handle": 6,
+       "bets": 60
       },
       {
-       "label": "Portland State +14.5",
+       "label": "Portland State +13.5",
+       "odds": "-105",
+       "handle": 94,
+       "bets": 40
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 155.5",
        "odds": "-110",
-       "handle": 0,
-       "bets": 0
+       "handle": 94,
+       "bets": 60
+      },
+      {
+       "label": "Under 155.5",
+       "odds": "-110",
+       "handle": 6,
+       "bets": 40
       }
      ]
     }
@@ -2077,13 +1675,71 @@
      "sides": [
       {
        "label": "Cal State Fullerton",
-       "odds": "-399",
+       "odds": "-452",
+       "handle": 100,
+       "bets": 97
+      },
+      {
+       "label": "Utah Tech",
+       "odds": "+353",
+       "handle": 0,
+       "bets": 3
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Cal State Fullerton -9.5",
+       "odds": "-110",
+       "handle": 96,
+       "bets": 56
+      },
+      {
+       "label": "Utah Tech +9.5",
+       "odds": "-110",
+       "handle": 4,
+       "bets": 44
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 168.5",
+       "odds": "-113",
+       "handle": 47,
+       "bets": 17
+      },
+      {
+       "label": "Under 168.5",
+       "odds": "-107",
+       "handle": 53,
+       "bets": 83
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "North Dakota @ Montana State",
+   "start": "Sun 12/20 \u00b7 6:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Montana State",
+       "odds": "-600",
        "handle": 100,
        "bets": 100
       },
       {
-       "label": "Utah Tech",
-       "odds": "+315",
+       "label": "North Dakota",
+       "odds": "+456",
        "handle": 0,
        "bets": 0
       }
@@ -2093,16 +1749,33 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Cal State Fullerton -8.5",
-       "odds": "-113",
-       "handle": 70,
-       "bets": 50
+       "label": "Montana State -10.5",
+       "odds": "-111",
+       "handle": 0,
+       "bets": 25
       },
       {
-       "label": "Utah Tech +8.5",
+       "label": "North Dakota +10.5",
+       "odds": "-109",
+       "handle": 100,
+       "bets": 75
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 150.5",
        "odds": "-107",
-       "handle": 30,
-       "bets": 50
+       "handle": 1,
+       "bets": 33
+      },
+      {
+       "label": "Under 150.5",
+       "odds": "-113",
+       "handle": 99,
+       "bets": 67
       }
      ]
     }
@@ -2119,38 +1792,14 @@
       {
        "label": "Florida Atlantic",
        "odds": "+187",
-       "handle": 100,
-       "bets": 100
+       "handle": 50,
+       "bets": 43
       },
       {
        "label": "Colorado State",
        "odds": "-229",
-       "handle": 0,
-       "bets": 0
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAB",
-   "matchup": "North Dakota @ Montana State",
-   "start": "Sun 12/20 \u00b7 6:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Montana State",
-       "odds": "-620",
-       "handle": 100,
-       "bets": 100
-      },
-      {
-       "label": "North Dakota",
-       "odds": "+464",
-       "handle": 0,
-       "bets": 0
+       "handle": 50,
+       "bets": 57
       }
      ]
     },
@@ -2158,16 +1807,33 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Montana State -10.5",
-       "odds": "-111",
-       "handle": 0,
-       "bets": 0
+       "label": "Colorado State -4.5",
+       "odds": "-117",
+       "handle": 99,
+       "bets": 45
       },
       {
-       "label": "North Dakota +10.5",
-       "odds": "-109",
+       "label": "Florida Atlantic +4.5",
+       "odds": "-103",
+       "handle": 1,
+       "bets": 55
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 156.5",
+       "odds": "-115",
        "handle": 100,
        "bets": 100
+      },
+      {
+       "label": "Under 156.5",
+       "odds": "-105",
+       "handle": 0,
+       "bets": 0
       }
      ]
     }
@@ -2183,15 +1849,15 @@
      "sides": [
       {
        "label": "Arizona State",
-       "odds": "-930",
-       "handle": 100,
-       "bets": 100
+       "odds": "-980",
+       "handle": 98,
+       "bets": 98
       },
       {
        "label": "San Diego",
-       "odds": "+660",
-       "handle": 0,
-       "bets": 0
+       "odds": "+690",
+       "handle": 2,
+       "bets": 2
       }
      ]
     },
@@ -2201,14 +1867,31 @@
       {
        "label": "Arizona State -13.5",
        "odds": "-112",
-       "handle": 3,
-       "bets": 50
+       "handle": 0,
+       "bets": 25
       },
       {
        "label": "San Diego +13.5",
        "odds": "-108",
-       "handle": 97,
-       "bets": 50
+       "handle": 100,
+       "bets": 75
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 140.5",
+       "odds": "-111",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Under 140.5",
+       "odds": "-109",
+       "handle": 0,
+       "bets": 0
       }
      ]
     }
@@ -2224,13 +1907,47 @@
      "sides": [
       {
        "label": "Kent State",
-       "odds": "-461",
+       "odds": "-536",
        "handle": 100,
        "bets": 100
       },
       {
        "label": "Omaha",
-       "odds": "+359",
+       "odds": "+412",
+       "handle": 0,
+       "bets": 0
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Kent State -10.5",
+       "odds": "-103",
+       "handle": 1,
+       "bets": 40
+      },
+      {
+       "label": "Omaha +10.5",
+       "odds": "-117",
+       "handle": 99,
+       "bets": 60
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 144.5",
+       "odds": "-106",
+       "handle": 100,
+       "bets": 100
+      },
+      {
+       "label": "Under 144.5",
+       "odds": "-115",
        "handle": 0,
        "bets": 0
       }
@@ -2248,15 +1965,15 @@
      "sides": [
       {
        "label": "Missouri",
-       "odds": "+1660",
-       "handle": 77,
-       "bets": 9
+       "odds": "+1540",
+       "handle": 73,
+       "bets": 7
       },
       {
        "label": "Illinois",
-       "odds": "-3200",
-       "handle": 23,
-       "bets": 91
+       "odds": "-2900",
+       "handle": 27,
+       "bets": 93
       }
      ]
     },
@@ -2264,16 +1981,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Illinois -20.5",
-       "odds": "-105",
-       "handle": 62,
-       "bets": 67
+       "label": "Illinois -19.5",
+       "odds": "-106",
+       "handle": 96,
+       "bets": 74
       },
       {
-       "label": "Missouri +20.5",
+       "label": "Missouri +19.5",
        "odds": "-115",
-       "handle": 38,
-       "bets": 33
+       "handle": 4,
+       "bets": 26
       }
      ]
     },
@@ -2282,14 +1999,14 @@
      "sides": [
       {
        "label": "Over 170.5",
-       "odds": "-105",
-       "handle": 85,
+       "odds": "-109",
+       "handle": 82,
        "bets": 50
       },
       {
        "label": "Under 170.5",
-       "odds": "-115",
-       "handle": 15,
+       "odds": "-111",
+       "handle": 18,
        "bets": 50
       }
      ]
@@ -2306,15 +2023,15 @@
      "sides": [
       {
        "label": "Loyola Chicago",
-       "odds": "+263",
+       "odds": "+248",
        "handle": 0,
-       "bets": 0
+       "bets": 4
       },
       {
        "label": "Nevada",
-       "odds": "-329",
+       "odds": "-309",
        "handle": 100,
-       "bets": 100
+       "bets": 96
       }
      ]
     },
@@ -2322,16 +2039,33 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Nevada -7.5",
-       "odds": "-117",
-       "handle": 0,
-       "bets": 0
+       "label": "Nevada -6.5",
+       "odds": "-112",
+       "handle": 100,
+       "bets": 69
       },
       {
-       "label": "Loyola Chicago +7.5",
-       "odds": "-103",
-       "handle": 100,
-       "bets": 100
+       "label": "Loyola Chicago +6.5",
+       "odds": "-108",
+       "handle": 0,
+       "bets": 31
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 141.5",
+       "odds": "-111",
+       "handle": 5,
+       "bets": 75
+      },
+      {
+       "label": "Under 141.5",
+       "odds": "-109",
+       "handle": 95,
+       "bets": 25
       }
      ]
     }
@@ -2347,13 +2081,13 @@
      "sides": [
       {
        "label": "UTEP",
-       "odds": "-347",
+       "odds": "-295",
        "handle": 100,
        "bets": 100
       },
       {
        "label": "Howard",
-       "odds": "+277",
+       "odds": "+238",
        "handle": 0,
        "bets": 0
       }
@@ -2363,16 +2097,33 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "UTEP -7.5",
-       "odds": "-110",
-       "handle": 100,
-       "bets": 100
+       "label": "UTEP -6.5",
+       "odds": "-111",
+       "handle": 80,
+       "bets": 63
       },
       {
-       "label": "Howard +7.5",
-       "odds": "-110",
+       "label": "Howard +6.5",
+       "odds": "-108",
+       "handle": 20,
+       "bets": 38
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 140.5",
+       "odds": "-109",
        "handle": 0,
        "bets": 0
+      },
+      {
+       "label": "Under 140.5",
+       "odds": "-111",
+       "handle": 100,
+       "bets": 100
       }
      ]
     }
@@ -2384,19 +2135,53 @@
    "start": "Sun 12/20 \u00b7 10:00 PM ET",
    "markets": [
     {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Hawaii",
+       "odds": "-120",
+       "handle": 66,
+       "bets": 63
+      },
+      {
+       "label": "UC Irvine",
+       "odds": "-101",
+       "handle": 34,
+       "bets": 37
+      }
+     ]
+    },
+    {
      "name": "Spread",
      "sides": [
       {
-       "label": "UC Irvine -1.5",
-       "odds": "-103",
-       "handle": 100,
-       "bets": 100
+       "label": "Hawaii -1.5",
+       "odds": "-109",
+       "handle": 9,
+       "bets": 25
       },
       {
-       "label": "Hawaii +1.5",
-       "odds": "-117",
+       "label": "UC Irvine +1.5",
+       "odds": "-111",
+       "handle": 91,
+       "bets": 75
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 141.5",
+       "odds": "-115",
        "handle": 0,
        "bets": 0
+      },
+      {
+       "label": "Under 141.5",
+       "odds": "-105",
+       "handle": 100,
+       "bets": 100
       }
      ]
     }
