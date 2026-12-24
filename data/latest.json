@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:39:34.395293-06:00",
+ "updated": "2026-12-24T15:59:19.421062-06:00",
  "counts": {
   "NFL": 0,
   "NCAAF": 14,
@@ -38,8 +38,8 @@
    "market": "Total",
    "side": "Under 45.5",
    "odds": "-105",
-   "bets": 25,
-   "handle": 91,
+   "bets": 24,
+   "handle": 90,
    "gap": 66,
    "tier": "Strong"
   },
@@ -81,6 +81,18 @@
   },
   {
    "league": "NCAAF",
+   "matchup": "Illinois @ North Carolina",
+   "start": "Sat 12/26 \u00b7 3:30 PM ET",
+   "market": "Total",
+   "side": "Under 47.5",
+   "odds": "-108",
+   "bets": 33,
+   "handle": 90,
+   "gap": 57,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAF",
    "matchup": "Minnesota @ UCF",
    "start": "Sat 12/26 \u00b7 7:30 PM ET",
    "market": "Spread",
@@ -101,18 +113,6 @@
    "bets": 33,
    "handle": 90,
    "gap": 57,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAF",
-   "matchup": "Illinois @ North Carolina",
-   "start": "Sat 12/26 \u00b7 3:30 PM ET",
-   "market": "Total",
-   "side": "Under 47.5",
-   "odds": "-108",
-   "bets": 36,
-   "handle": 91,
-   "gap": 55,
    "tier": "Strong"
   },
   {
@@ -146,8 +146,8 @@
    "market": "Moneyline",
    "side": "Miami FL",
    "odds": "-120",
-   "bets": 31,
-   "handle": 61,
+   "bets": 30,
+   "handle": 60,
    "gap": 30,
    "tier": "Strong"
   }
@@ -163,14 +163,14 @@
      "sides": [
       {
        "label": "UNLV",
-       "odds": "-218",
-       "handle": 94,
+       "odds": "-238",
+       "handle": 95,
        "bets": 87
       },
       {
        "label": "San Diego State",
-       "odds": "+180",
-       "handle": 6,
+       "odds": "+195",
+       "handle": 5,
        "bets": 13
       }
      ]
@@ -179,16 +179,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "UNLV -5.5",
+       "label": "UNLV -6.5",
        "odds": "-108",
        "handle": 83,
-       "bets": 82
+       "bets": 81
       },
       {
-       "label": "San Diego State +5.5",
+       "label": "San Diego State +6.5",
        "odds": "-112",
        "handle": 17,
-       "bets": 18
+       "bets": 19
       }
      ]
     },
@@ -198,13 +198,13 @@
       {
        "label": "Over 50.5",
        "odds": "-118",
-       "handle": 66,
+       "handle": 65,
        "bets": 74
       },
       {
        "label": "Under 50.5",
        "odds": "-102",
-       "handle": 34,
+       "handle": 35,
        "bets": 26
       }
      ]
@@ -221,14 +221,14 @@
      "sides": [
       {
        "label": "Northwestern",
-       "odds": "-142",
-       "handle": 90,
+       "odds": "-135",
+       "handle": 89,
        "bets": 66
       },
       {
        "label": "Virginia",
-       "odds": "+120",
-       "handle": 10,
+       "odds": "+114",
+       "handle": 11,
        "bets": 34
       }
      ]
@@ -240,13 +240,13 @@
        "label": "Northwestern -2.5",
        "odds": "-110",
        "handle": 97,
-       "bets": 68
+       "bets": 69
       },
       {
        "label": "Virginia +2.5",
        "odds": "-110",
        "handle": 3,
-       "bets": 32
+       "bets": 31
       }
      ]
     },
@@ -312,14 +312,14 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 51.5",
-       "odds": "-102",
+       "label": "Over 50.5",
+       "odds": "-118",
        "handle": 89,
        "bets": 90
       },
       {
-       "label": "Under 51.5",
-       "odds": "-118",
+       "label": "Under 50.5",
+       "odds": "-102",
        "handle": 11,
        "bets": 10
       }
@@ -337,15 +337,15 @@
      "sides": [
       {
        "label": "North Carolina",
-       "odds": "-250",
+       "odds": "-258",
        "handle": 70,
-       "bets": 90
+       "bets": 91
       },
       {
        "label": "Illinois",
-       "odds": "+205",
+       "odds": "+210",
        "handle": 30,
-       "bets": 10
+       "bets": 9
       }
      ]
     },
@@ -353,15 +353,15 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "North Carolina -6.5",
-       "odds": "-120",
-       "handle": 30,
+       "label": "North Carolina -7",
+       "odds": "-105",
+       "handle": 28,
        "bets": 33
       },
       {
-       "label": "Illinois +6.5",
-       "odds": "+100",
-       "handle": 70,
+       "label": "Illinois +7",
+       "odds": "-115",
+       "handle": 72,
        "bets": 67
       }
      ]
@@ -372,14 +372,14 @@
       {
        "label": "Over 47.5",
        "odds": "-112",
-       "handle": 9,
-       "bets": 64
+       "handle": 10,
+       "bets": 67
       },
       {
        "label": "Under 47.5",
        "odds": "-108",
-       "handle": 91,
-       "bets": 36
+       "handle": 90,
+       "bets": 33
       }
      ]
     }
@@ -396,14 +396,14 @@
       {
        "label": "Central Michigan",
        "odds": "+145",
-       "handle": 32,
-       "bets": 18
+       "handle": 33,
+       "bets": 19
       },
       {
        "label": "Marshall",
        "odds": "-175",
-       "handle": 68,
-       "bets": 82
+       "handle": 67,
+       "bets": 81
       }
      ]
     },
@@ -430,14 +430,14 @@
       {
        "label": "Over 45.5",
        "odds": "-115",
-       "handle": 9,
-       "bets": 75
+       "handle": 10,
+       "bets": 76
       },
       {
        "label": "Under 45.5",
        "odds": "-105",
-       "handle": 91,
-       "bets": 25
+       "handle": 90,
+       "bets": 24
       }
      ]
     }
@@ -455,13 +455,13 @@
        "label": "UCF",
        "odds": "-162",
        "handle": 75,
-       "bets": 64
+       "bets": 65
       },
       {
        "label": "Minnesota",
        "odds": "+136",
        "handle": 25,
-       "bets": 36
+       "bets": 35
       }
      ]
     },
@@ -803,13 +803,13 @@
        "label": "Auburn",
        "odds": "-270",
        "handle": 88,
-       "bets": 95
+       "bets": 96
       },
       {
        "label": "Louisville",
        "odds": "+220",
        "handle": 12,
-       "bets": 5
+       "bets": 4
       }
      ]
     },
@@ -918,14 +918,14 @@
       {
        "label": "Utah",
        "odds": "+100",
-       "handle": 39,
-       "bets": 69
+       "handle": 40,
+       "bets": 70
       },
       {
        "label": "Miami FL",
        "odds": "-120",
-       "handle": 61,
-       "bets": 31
+       "handle": 60,
+       "bets": 30
       }
      ]
     },
@@ -935,14 +935,14 @@
       {
        "label": "Miami FL -1.5",
        "odds": "-110",
-       "handle": 32,
-       "bets": 27
+       "handle": 33,
+       "bets": 28
       },
       {
        "label": "Utah +1.5",
        "odds": "-110",
-       "handle": 68,
-       "bets": 73
+       "handle": 67,
+       "bets": 72
       }
      ]
     },
