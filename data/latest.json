@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:34:13.047625-06:00",
+ "updated": "2026-12-25T15:57:33.720996-06:00",
  "counts": {
   "NFL": 0,
   "NCAAF": 17,
@@ -29,6 +29,18 @@
    "bets": 14,
    "handle": 96,
    "gap": 82,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAF",
+   "matchup": "SMU @ UCLA",
+   "start": "Thu 12/31 \u00b7 2:00 PM ET",
+   "market": "Total",
+   "side": "Under 49.5",
+   "odds": "-115",
+   "bets": 22,
+   "handle": 96,
+   "gap": 74,
    "tier": "Strong"
   },
   {
@@ -74,9 +86,9 @@
    "market": "Total",
    "side": "Under 44.5",
    "odds": "-108",
-   "bets": 19,
+   "bets": 18,
    "handle": 84,
-   "gap": 65,
+   "gap": 66,
    "tier": "Strong"
   },
   {
@@ -129,18 +141,6 @@
   },
   {
    "league": "NCAAF",
-   "matchup": "Minnesota @ UCF",
-   "start": "Sat 12/26 \u00b7 7:30 PM ET",
-   "market": "Spread",
-   "side": "Minnesota +3.5",
-   "odds": "-115",
-   "bets": 45,
-   "handle": 95,
-   "gap": 50,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAF",
    "matchup": "Illinois @ North Carolina",
    "start": "Sat 12/26 \u00b7 3:30 PM ET",
    "market": "Total",
@@ -148,6 +148,18 @@
    "odds": "-112",
    "bets": 33,
    "handle": 81,
+   "gap": 48,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAF",
+   "matchup": "Minnesota @ UCF",
+   "start": "Sat 12/26 \u00b7 7:30 PM ET",
+   "market": "Spread",
+   "side": "Minnesota +3.5",
+   "odds": "-115",
+   "bets": 44,
+   "handle": 92,
    "gap": 48,
    "tier": "Strong"
   },
@@ -182,9 +194,9 @@
    "market": "Total",
    "side": "Under 223.5",
    "odds": "-113",
-   "bets": 29,
+   "bets": 33,
    "handle": 67,
-   "gap": 38,
+   "gap": 34,
    "tier": "Strong"
   },
   {
@@ -195,8 +207,8 @@
    "side": "Miami FL",
    "odds": "-120",
    "bets": 30,
-   "handle": 59,
-   "gap": 29,
+   "handle": 58,
+   "gap": 28,
    "tier": "Strong"
   }
  ],
@@ -253,7 +265,7 @@
        "label": "Under 42.5",
        "odds": "-108",
        "handle": 0,
-       "bets": 13
+       "bets": 12
       }
      ]
     }
@@ -270,14 +282,14 @@
       {
        "label": "Pittsburgh",
        "odds": "+185",
-       "handle": 26,
-       "bets": 19
+       "handle": 25,
+       "bets": 18
       },
       {
        "label": "James Madison",
        "odds": "-225",
-       "handle": 74,
-       "bets": 81
+       "handle": 75,
+       "bets": 82
       }
      ]
     },
@@ -288,13 +300,13 @@
        "label": "James Madison -5.5",
        "odds": "-115",
        "handle": 95,
-       "bets": 56
+       "bets": 57
       },
       {
        "label": "Pittsburgh +5.5",
        "odds": "-105",
        "handle": 5,
-       "bets": 44
+       "bets": 43
       }
      ]
     },
@@ -328,14 +340,14 @@
       {
        "label": "North Carolina",
        "odds": "-270",
-       "handle": 67,
-       "bets": 87
+       "handle": 65,
+       "bets": 85
       },
       {
        "label": "Illinois",
        "odds": "+220",
-       "handle": 33,
-       "bets": 13
+       "handle": 35,
+       "bets": 15
       }
      ]
     },
@@ -346,13 +358,13 @@
        "label": "North Carolina -7",
        "odds": "-115",
        "handle": 45,
-       "bets": 43
+       "bets": 44
       },
       {
        "label": "Illinois +7",
        "odds": "-105",
        "handle": 55,
-       "bets": 57
+       "bets": 56
       }
      ]
     },
@@ -421,13 +433,13 @@
        "label": "Over 44.5",
        "odds": "-112",
        "handle": 16,
-       "bets": 81
+       "bets": 82
       },
       {
        "label": "Under 44.5",
        "odds": "-108",
        "handle": 84,
-       "bets": 19
+       "bets": 18
       }
      ]
     }
@@ -445,13 +457,13 @@
        "label": "UCF",
        "odds": "-170",
        "handle": 91,
-       "bets": 68
+       "bets": 67
       },
       {
        "label": "Minnesota",
        "odds": "+142",
        "handle": 9,
-       "bets": 32
+       "bets": 33
       }
      ]
     },
@@ -461,14 +473,14 @@
       {
        "label": "UCF -3.5",
        "odds": "-105",
-       "handle": 5,
-       "bets": 55
+       "handle": 8,
+       "bets": 56
       },
       {
        "label": "Minnesota +3.5",
        "odds": "-115",
-       "handle": 95,
-       "bets": 45
+       "handle": 92,
+       "bets": 44
       }
      ]
     },
@@ -577,14 +589,14 @@
       {
        "label": "Arizona -5.5",
        "odds": "-115",
-       "handle": 1,
-       "bets": 39
+       "handle": 4,
+       "bets": 40
       },
       {
        "label": "Duke +5.5",
        "odds": "-105",
-       "handle": 99,
-       "bets": 61
+       "handle": 96,
+       "bets": 60
       }
      ]
     },
@@ -908,13 +920,13 @@
       {
        "label": "Utah",
        "odds": "+100",
-       "handle": 41,
+       "handle": 42,
        "bets": 70
       },
       {
        "label": "Miami FL",
        "odds": "-120",
-       "handle": 59,
+       "handle": 58,
        "bets": 30
       }
      ]
@@ -1058,14 +1070,14 @@
       {
        "label": "Over 49.5",
        "odds": "-105",
-       "handle": 66,
-       "bets": 88
+       "handle": 4,
+       "bets": 78
       },
       {
        "label": "Under 49.5",
        "odds": "-115",
-       "handle": 34,
-       "bets": 13
+       "handle": 96,
+       "bets": 22
       }
      ]
     }
@@ -1215,13 +1227,13 @@
       {
        "label": "MIN Timberwolves -4.5",
        "odds": "-111",
-       "handle": 67,
+       "handle": 68,
        "bets": 51
       },
       {
        "label": "OKC Thunder +4.5",
        "odds": "-109",
-       "handle": 33,
+       "handle": 32,
        "bets": 49
       }
      ]
@@ -1233,13 +1245,13 @@
        "label": "Over 223.5",
        "odds": "-107",
        "handle": 33,
-       "bets": 71
+       "bets": 67
       },
       {
        "label": "Under 223.5",
        "odds": "-113",
        "handle": 67,
-       "bets": 29
+       "bets": 33
       }
      ]
     }
@@ -1256,13 +1268,13 @@
       {
        "label": "GS Warriors",
        "odds": "+155",
-       "handle": 14,
+       "handle": 16,
        "bets": 31
       },
       {
        "label": "DEN Nuggets",
        "odds": "-185",
-       "handle": 86,
+       "handle": 84,
        "bets": 69
       }
      ]
@@ -1274,13 +1286,13 @@
        "label": "DEN Nuggets -4.5",
        "odds": "-110",
        "handle": 68,
-       "bets": 53
+       "bets": 52
       },
       {
        "label": "GS Warriors +4.5",
        "odds": "-110",
        "handle": 32,
-       "bets": 47
+       "bets": 48
       }
      ]
     },
@@ -1291,13 +1303,13 @@
        "label": "Over 235.5",
        "odds": "-113",
        "handle": 66,
-       "bets": 68
+       "bets": 67
       },
       {
        "label": "Under 235.5",
        "odds": "-107",
        "handle": 34,
-       "bets": 32
+       "bets": 33
       }
      ]
     }
