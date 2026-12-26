@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T13:26:02.184969-06:00",
+ "updated": "2026-12-26T14:53:48.463505-06:00",
  "counts": {
   "NFL": 1,
-  "NCAAF": 18,
+  "NCAAF": 17,
   "NBA": 0,
   "NCAAB": 0
  },
@@ -26,9 +26,9 @@
    "market": "Total",
    "side": "Under 46.5",
    "odds": "-108",
-   "bets": 13,
+   "bets": 12,
    "handle": 95,
-   "gap": 82,
+   "gap": 83,
    "tier": "Strong"
   },
   {
@@ -49,7 +49,7 @@
    "start": "Tue 12/29 \u00b7 9:00 PM ET",
    "market": "Spread",
    "side": "Houston +3",
-   "odds": "-102",
+   "odds": "-105",
    "bets": 29,
    "handle": 96,
    "gap": 67,
@@ -75,8 +75,8 @@
    "side": "Duke",
    "odds": "+190",
    "bets": 10,
-   "handle": 72,
-   "gap": 62,
+   "handle": 71,
+   "gap": 61,
    "tier": "Strong"
   },
   {
@@ -98,9 +98,9 @@
    "market": "Spread",
    "side": "SMU +6",
    "odds": "-110",
-   "bets": 27,
-   "handle": 86,
-   "gap": 59,
+   "bets": 26,
+   "handle": 82,
+   "gap": 56,
    "tier": "Strong"
   },
   {
@@ -110,21 +110,9 @@
    "market": "Total",
    "side": "Under 51.5",
    "odds": "-110",
-   "bets": 14,
-   "handle": 64,
-   "gap": 50,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAF",
-   "matchup": "Marshall @ Central Michigan",
-   "start": "Sat 12/26 \u00b7 5:30 PM ET",
-   "market": "Total",
-   "side": "Under 42.5",
-   "odds": "-105",
-   "bets": 19,
-   "handle": 66,
-   "gap": 47,
+   "bets": 13,
+   "handle": 61,
+   "gap": 48,
    "tier": "Strong"
   },
   {
@@ -141,18 +129,6 @@
   },
   {
    "league": "NCAAF",
-   "matchup": "Army @ Virginia Tech",
-   "start": "Mon 12/28 \u00b7 2:00 PM ET",
-   "market": "Moneyline",
-   "side": "Army",
-   "odds": "+105",
-   "bets": 44,
-   "handle": 80,
-   "gap": 36,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAF",
    "matchup": "Louisville @ Auburn",
    "start": "Wed 12/30 \u00b7 11:30 AM ET",
    "market": "Total",
@@ -165,14 +141,26 @@
   },
   {
    "league": "NCAAF",
-   "matchup": "Illinois @ North Carolina",
-   "start": "Sat 12/26 \u00b7 3:30 PM ET",
+   "matchup": "Marshall @ Central Michigan",
+   "start": "Sat 12/26 \u00b7 5:30 PM ET",
    "market": "Total",
-   "side": "Under 45.5",
-   "odds": "-108",
-   "bets": 45,
-   "handle": 79,
+   "side": "Under 42.5",
+   "odds": "-105",
+   "bets": 18,
+   "handle": 52,
    "gap": 34,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAF",
+   "matchup": "Army @ Virginia Tech",
+   "start": "Mon 12/28 \u00b7 2:00 PM ET",
+   "market": "Moneyline",
+   "side": "Army",
+   "odds": "+105",
+   "bets": 43,
+   "handle": 72,
+   "gap": 29,
    "tier": "Strong"
   },
   {
@@ -218,8 +206,8 @@
    "market": "Total",
    "side": "Under 41.5",
    "odds": "-104",
-   "bets": 46,
-   "handle": 69,
+   "bets": 45,
+   "handle": 68,
    "gap": 23,
    "tier": "Strong"
   },
@@ -228,11 +216,11 @@
    "matchup": "Minnesota @ UCF",
    "start": "Sat 12/26 \u00b7 7:30 PM ET",
    "market": "Spread",
-   "side": "Minnesota +3.5",
-   "odds": "-108",
-   "bets": 41,
-   "handle": 64,
-   "gap": 23,
+   "side": "Minnesota +3",
+   "odds": "-105",
+   "bets": 39,
+   "handle": 59,
+   "gap": 20,
    "tier": "Strong"
   },
   {
@@ -240,10 +228,10 @@
    "matchup": "Marshall @ Central Michigan",
    "start": "Sat 12/26 \u00b7 5:30 PM ET",
    "market": "Spread",
-   "side": "Central Michigan +6.5",
-   "odds": "-102",
-   "bets": 38,
-   "handle": 56,
+   "side": "Central Michigan +7",
+   "odds": "-110",
+   "bets": 39,
+   "handle": 57,
    "gap": 18,
    "tier": "Solid"
   },
@@ -258,18 +246,6 @@
    "handle": 65,
    "gap": 18,
    "tier": "Solid"
-  },
-  {
-   "league": "NCAAF",
-   "matchup": "Florida @ Nebraska",
-   "start": "Thu 12/31 \u00b7 12:00 PM ET",
-   "market": "Spread",
-   "side": "Nebraska +3",
-   "odds": "-120",
-   "bets": 49,
-   "handle": 53,
-   "gap": 4,
-   "tier": "Lean"
   }
  ],
  "games": [
@@ -283,15 +259,15 @@
      "sides": [
       {
        "label": "MIN Vikings",
-       "odds": "-330",
-       "handle": 91,
-       "bets": 93
+       "odds": "-326",
+       "handle": 92,
+       "bets": 92
       },
       {
        "label": "WAS Commanders",
-       "odds": "+266",
-       "handle": 9,
-       "bets": 7
+       "odds": "+264",
+       "handle": 8,
+       "bets": 8
       }
      ]
     },
@@ -301,13 +277,13 @@
       {
        "label": "MIN Vikings -7",
        "odds": "-115",
-       "handle": 76,
+       "handle": 78,
        "bets": 70
       },
       {
        "label": "WAS Commanders +7",
        "odds": "-105",
-       "handle": 24,
+       "handle": 22,
        "bets": 30
       }
      ]
@@ -318,71 +294,13 @@
       {
        "label": "Over 41.5",
        "odds": "-115",
-       "handle": 31,
+       "handle": 32,
        "bets": 55
       },
       {
        "label": "Under 41.5",
        "odds": "-104",
-       "handle": 69,
-       "bets": 46
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAF",
-   "matchup": "Illinois @ North Carolina",
-   "start": "Sat 12/26 \u00b7 3:30 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "North Carolina",
-       "odds": "-325",
-       "handle": 86,
-       "bets": 86
-      },
-      {
-       "label": "Illinois",
-       "odds": "+260",
-       "handle": 14,
-       "bets": 14
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "North Carolina -8.5",
-       "odds": "-108",
        "handle": 68,
-       "bets": 61
-      },
-      {
-       "label": "Illinois +8.5",
-       "odds": "-112",
-       "handle": 32,
-       "bets": 39
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 45.5",
-       "odds": "-112",
-       "handle": 21,
-       "bets": 55
-      },
-      {
-       "label": "Under 45.5",
-       "odds": "-108",
-       "handle": 79,
        "bets": 45
       }
      ]
@@ -400,14 +318,14 @@
       {
        "label": "Central Michigan",
        "odds": "+195",
-       "handle": 33,
-       "bets": 22
+       "handle": 29,
+       "bets": 21
       },
       {
        "label": "Marshall",
        "odds": "-238",
-       "handle": 67,
-       "bets": 78
+       "handle": 71,
+       "bets": 79
       }
      ]
     },
@@ -415,16 +333,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Marshall -6.5",
-       "odds": "-118",
-       "handle": 44,
-       "bets": 62
+       "label": "Marshall -7",
+       "odds": "-110",
+       "handle": 43,
+       "bets": 61
       },
       {
-       "label": "Central Michigan +6.5",
-       "odds": "-102",
-       "handle": 56,
-       "bets": 38
+       "label": "Central Michigan +7",
+       "odds": "-110",
+       "handle": 57,
+       "bets": 39
       }
      ]
     },
@@ -434,14 +352,14 @@
       {
        "label": "Over 42.5",
        "odds": "-115",
-       "handle": 34,
-       "bets": 81
+       "handle": 48,
+       "bets": 82
       },
       {
        "label": "Under 42.5",
        "odds": "-105",
-       "handle": 66,
-       "bets": 19
+       "handle": 52,
+       "bets": 18
       }
      ]
     }
@@ -457,15 +375,15 @@
      "sides": [
       {
        "label": "UCF",
-       "odds": "-185",
-       "handle": 79,
-       "bets": 72
+       "odds": "-166",
+       "handle": 77,
+       "bets": 73
       },
       {
        "label": "Minnesota",
-       "odds": "+154",
-       "handle": 21,
-       "bets": 28
+       "odds": "+140",
+       "handle": 23,
+       "bets": 27
       }
      ]
     },
@@ -473,16 +391,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "UCF -3.5",
-       "odds": "-112",
-       "handle": 36,
-       "bets": 59
+       "label": "UCF -3",
+       "odds": "-115",
+       "handle": 41,
+       "bets": 61
       },
       {
-       "label": "Minnesota +3.5",
-       "odds": "-108",
-       "handle": 64,
-       "bets": 41
+       "label": "Minnesota +3",
+       "odds": "-105",
+       "handle": 59,
+       "bets": 39
       }
      ]
     },
@@ -492,14 +410,14 @@
       {
        "label": "Over 41.5",
        "odds": "-112",
-       "handle": 80,
-       "bets": 93
+       "handle": 77,
+       "bets": 91
       },
       {
        "label": "Under 41.5",
        "odds": "-108",
-       "handle": 20,
-       "bets": 7
+       "handle": 23,
+       "bets": 9
       }
      ]
     }
@@ -516,14 +434,14 @@
       {
        "label": "Virginia Tech",
        "odds": "-125",
-       "handle": 20,
-       "bets": 56
+       "handle": 28,
+       "bets": 57
       },
       {
        "label": "Army",
        "odds": "+105",
-       "handle": 80,
-       "bets": 44
+       "handle": 72,
+       "bets": 43
       }
      ]
     },
@@ -534,13 +452,13 @@
        "label": "Virginia Tech -1.5",
        "odds": "-115",
        "handle": 9,
-       "bets": 38
+       "bets": 39
       },
       {
        "label": "Army +1.5",
        "odds": "-105",
        "handle": 91,
-       "bets": 62
+       "bets": 61
       }
      ]
     },
@@ -551,13 +469,13 @@
        "label": "Over 45.5",
        "odds": "-112",
        "handle": 54,
-       "bets": 83
+       "bets": 85
       },
       {
        "label": "Under 45.5",
        "odds": "-108",
        "handle": 46,
-       "bets": 17
+       "bets": 15
       }
      ]
     }
@@ -574,13 +492,13 @@
       {
        "label": "Arizona",
        "odds": "-230",
-       "handle": 28,
+       "handle": 29,
        "bets": 90
       },
       {
        "label": "Duke",
        "odds": "+190",
-       "handle": 72,
+       "handle": 71,
        "bets": 10
       }
      ]
@@ -591,14 +509,14 @@
       {
        "label": "Arizona -6.5",
        "odds": "-110",
-       "handle": 4,
-       "bets": 40
+       "handle": 5,
+       "bets": 43
       },
       {
        "label": "Duke +6.5",
        "odds": "-110",
-       "handle": 96,
-       "bets": 60
+       "handle": 95,
+       "bets": 57
       }
      ]
     },
@@ -608,14 +526,14 @@
       {
        "label": "Over 51.5",
        "odds": "-108",
-       "handle": 67,
-       "bets": 75
+       "handle": 68,
+       "bets": 79
       },
       {
        "label": "Under 51.5",
        "odds": "-112",
-       "handle": 33,
-       "bets": 25
+       "handle": 32,
+       "bets": 21
       }
      ]
     }
@@ -673,7 +591,7 @@
        "label": "Under 46.5",
        "odds": "-108",
        "handle": 95,
-       "bets": 13
+       "bets": 12
       }
      ]
     }
@@ -690,14 +608,14 @@
       {
        "label": "Clemson",
        "odds": "-135",
-       "handle": 86,
-       "bets": 50
+       "handle": 87,
+       "bets": 53
       },
       {
        "label": "Oklahoma State",
        "odds": "+114",
-       "handle": 14,
-       "bets": 50
+       "handle": 13,
+       "bets": 47
       }
      ]
     },
@@ -708,13 +626,13 @@
        "label": "Clemson -2.5",
        "odds": "-108",
        "handle": 18,
-       "bets": 24
+       "bets": 23
       },
       {
        "label": "Oklahoma State +2.5",
        "odds": "-112",
        "handle": 82,
-       "bets": 76
+       "bets": 77
       }
      ]
     },
@@ -724,14 +642,14 @@
       {
        "label": "Over 51.5",
        "odds": "-110",
-       "handle": 36,
-       "bets": 86
+       "handle": 39,
+       "bets": 87
       },
       {
        "label": "Under 51.5",
        "odds": "-110",
-       "handle": 64,
-       "bets": 14
+       "handle": 61,
+       "bets": 13
       }
      ]
     }
@@ -748,13 +666,13 @@
       {
        "label": "Oregon",
        "odds": "-166",
-       "handle": 68,
+       "handle": 69,
        "bets": 88
       },
       {
        "label": "Houston",
        "odds": "+140",
-       "handle": 32,
+       "handle": 31,
        "bets": 12
       }
      ]
@@ -764,13 +682,13 @@
      "sides": [
       {
        "label": "Oregon -3",
-       "odds": "-118",
+       "odds": "-115",
        "handle": 4,
        "bets": 71
       },
       {
        "label": "Houston +3",
-       "odds": "-102",
+       "odds": "-105",
        "handle": 96,
        "bets": 29
       }
@@ -780,16 +698,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 57.5",
-       "odds": "-108",
+       "label": "Over 58.5",
+       "odds": "-115",
        "handle": 100,
-       "bets": 83
+       "bets": 88
       },
       {
-       "label": "Under 57.5",
-       "odds": "-112",
+       "label": "Under 58.5",
+       "odds": "-105",
        "handle": 0,
-       "bets": 17
+       "bets": 13
       }
      ]
     }
@@ -806,13 +724,13 @@
       {
        "label": "Auburn",
        "odds": "-270",
-       "handle": 81,
+       "handle": 82,
        "bets": 94
       },
       {
        "label": "Louisville",
        "odds": "+220",
-       "handle": 19,
+       "handle": 18,
        "bets": 6
       }
      ]
@@ -939,14 +857,14 @@
       {
        "label": "Miami FL -1.5",
        "odds": "-110",
-       "handle": 30,
-       "bets": 28
+       "handle": 29,
+       "bets": 27
       },
       {
        "label": "Utah +1.5",
        "odds": "-110",
-       "handle": 70,
-       "bets": 72
+       "handle": 71,
+       "bets": 73
       }
      ]
     },
@@ -981,13 +899,13 @@
        "label": "Nebraska",
        "odds": "+124",
        "handle": 4,
-       "bets": 16
+       "bets": 15
       },
       {
        "label": "Florida",
        "odds": "-148",
        "handle": 96,
-       "bets": 84
+       "bets": 85
       }
      ]
     },
@@ -997,14 +915,14 @@
       {
        "label": "Florida -3",
        "odds": "+100",
-       "handle": 47,
-       "bets": 51
+       "handle": 42,
+       "bets": 50
       },
       {
        "label": "Nebraska +3",
        "odds": "-120",
-       "handle": 53,
-       "bets": 49
+       "handle": 58,
+       "bets": 50
       }
      ]
     },
@@ -1012,14 +930,14 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 46.5",
-       "odds": "-118",
+       "label": "Over 47.5",
+       "odds": "-102",
        "handle": 100,
        "bets": 100
       },
       {
-       "label": "Under 46.5",
-       "odds": "-102",
+       "label": "Under 47.5",
+       "odds": "-118",
        "handle": 0,
        "bets": 0
       }
@@ -1055,14 +973,14 @@
       {
        "label": "UCLA -6",
        "odds": "-110",
-       "handle": 14,
-       "bets": 73
+       "handle": 18,
+       "bets": 74
       },
       {
        "label": "SMU +6",
        "odds": "-110",
-       "handle": 86,
-       "bets": 27
+       "handle": 82,
+       "bets": 26
       }
      ]
     },
@@ -1112,15 +1030,15 @@
      "sides": [
       {
        "label": "USC -1.5",
-       "odds": "-105",
-       "handle": 92,
-       "bets": 50
+       "odds": "-108",
+       "handle": 95,
+       "bets": 52
       },
       {
        "label": "Ole Miss +1.5",
-       "odds": "-115",
-       "handle": 8,
-       "bets": 50
+       "odds": "-112",
+       "handle": 5,
+       "bets": 48
       }
      ]
     },
@@ -1128,16 +1046,16 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 62.5",
-       "odds": "-108",
-       "handle": 87,
-       "bets": 80
+       "label": "Over 63.5",
+       "odds": "-112",
+       "handle": 95,
+       "bets": 82
       },
       {
-       "label": "Under 62.5",
-       "odds": "-112",
-       "handle": 13,
-       "bets": 20
+       "label": "Under 63.5",
+       "odds": "-108",
+       "handle": 5,
+       "bets": 18
       }
      ]
     }
@@ -1213,13 +1131,13 @@
        "label": "Notre Dame",
        "odds": "-380",
        "handle": 69,
-       "bets": 83
+       "bets": 84
       },
       {
        "label": "Iowa",
        "odds": "+300",
        "handle": 31,
-       "bets": 17
+       "bets": 16
       }
      ]
     },
@@ -1270,14 +1188,14 @@
       {
        "label": "Georgia",
        "odds": "-900",
-       "handle": 50,
-       "bets": 85
+       "handle": 53,
+       "bets": 86
       },
       {
        "label": "BYU",
        "odds": "+600",
-       "handle": 50,
-       "bets": 15
+       "handle": 47,
+       "bets": 14
       }
      ]
     },
@@ -1328,13 +1246,13 @@
       {
        "label": "Wake Forest",
        "odds": "+140",
-       "handle": 45,
+       "handle": 46,
        "bets": 40
       },
       {
        "label": "Texas",
        "odds": "-166",
-       "handle": 55,
+       "handle": 54,
        "bets": 60
       }
      ]
