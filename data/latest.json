@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T21:48:59.244700-06:00",
+ "updated": "2027-01-01T15:42:18.465255-06:00",
  "counts": {
   "NFL": 1,
-  "NCAAF": 7,
+  "NCAAF": 5,
   "NBA": 0,
-  "NCAAB": 0
+  "NCAAB": 3
  },
  "signals": [
   {
@@ -14,46 +14,70 @@
    "market": "Total",
    "side": "Under 43.5",
    "odds": "+102",
-   "bets": 30,
-   "handle": 92,
-   "gap": 62,
-   "tier": "Strong"
-  },
-  {
-   "league": "NCAAF",
-   "matchup": "Memphis @ Louisiana Tech",
-   "start": "Sat 1/2 \u00b7 3:30 PM ET",
-   "market": "Total",
-   "side": "Under 54.5",
-   "odds": "-105",
    "bets": 25,
-   "handle": 66,
-   "gap": 41,
+   "handle": 73,
+   "gap": 48,
    "tier": "Strong"
   },
   {
-   "league": "NCAAF",
-   "matchup": "Texas @ Wake Forest",
-   "start": "Fri 1/1 \u00b7 8:00 PM ET",
-   "market": "Total",
-   "side": "Under 43.5",
-   "odds": "-105",
-   "bets": 40,
-   "handle": 80,
+   "league": "NCAAB",
+   "matchup": "Charleston Southern @ Longwood",
+   "start": "Fri 1/1 \u00b7 5:00 PM ET",
+   "market": "Moneyline",
+   "side": "Longwood",
+   "odds": "-191",
+   "bets": 45,
+   "handle": 85,
    "gap": 40,
    "tier": "Strong"
   },
   {
    "league": "NCAAF",
-   "matchup": "Oklahoma @ Wisconsin",
-   "start": "Sat 1/2 \u00b7 12:00 PM ET",
-   "market": "Moneyline",
-   "side": "Wisconsin",
-   "odds": "+114",
-   "bets": 23,
-   "handle": 61,
-   "gap": 38,
+   "matchup": "Memphis @ Louisiana Tech",
+   "start": "Sat 1/2 \u00b7 4:00 PM ET",
+   "market": "Total",
+   "side": "Under 54.5",
+   "odds": "-105",
+   "bets": 30,
+   "handle": 58,
+   "gap": 28,
    "tier": "Strong"
+  },
+  {
+   "league": "NCAAF",
+   "matchup": "Texas @ Wake Forest",
+   "start": "Sat 1/2 \u00b7 4:00 PM ET",
+   "market": "Total",
+   "side": "Under 49.5",
+   "odds": "-110",
+   "bets": 41,
+   "handle": 68,
+   "gap": 27,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Fairfield @ Rider",
+   "start": "Fri 1/1 \u00b7 7:00 PM ET",
+   "market": "Spread",
+   "side": "Rider +9.5",
+   "odds": "-116",
+   "bets": 42,
+   "handle": 65,
+   "gap": 23,
+   "tier": "Strong"
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Illinois Chicago @ Belmont",
+   "start": "Fri 1/1 \u00b7 5:00 PM ET",
+   "market": "Moneyline",
+   "side": "Belmont",
+   "odds": "+101",
+   "bets": 46,
+   "handle": 57,
+   "gap": 11,
+   "tier": "Solid"
   }
  ],
  "games": [
@@ -67,15 +91,15 @@
      "sides": [
       {
        "label": "LA Chargers",
-       "odds": "+322",
-       "handle": 9,
-       "bets": 5
+       "odds": "+311",
+       "handle": 8,
+       "bets": 4
       },
       {
        "label": "KC Chiefs",
-       "odds": "-409",
-       "handle": 91,
-       "bets": 95
+       "odds": "-392",
+       "handle": 92,
+       "bets": 96
       }
      ]
     },
@@ -83,16 +107,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "KC Chiefs -7.5",
-       "odds": "-103",
-       "handle": 53,
-       "bets": 66
+       "label": "KC Chiefs -7",
+       "odds": "-116",
+       "handle": 77,
+       "bets": 67
       },
       {
-       "label": "LA Chargers +7.5",
-       "odds": "-117",
-       "handle": 47,
-       "bets": 34
+       "label": "LA Chargers +7",
+       "odds": "-104",
+       "handle": 23,
+       "bets": 33
       }
      ]
     },
@@ -101,189 +125,15 @@
      "sides": [
       {
        "label": "Over 43.5",
-       "odds": "-123",
-       "handle": 8,
-       "bets": 70
+       "odds": "-122",
+       "handle": 27,
+       "bets": 75
       },
       {
        "label": "Under 43.5",
        "odds": "+102",
-       "handle": 92,
-       "bets": 30
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAF",
-   "matchup": "Iowa @ Notre Dame",
-   "start": "Fri 1/1 \u00b7 12:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Notre Dame",
-       "odds": "-395",
-       "handle": 74,
-       "bets": 84
-      },
-      {
-       "label": "Iowa",
-       "odds": "+310",
-       "handle": 26,
-       "bets": 16
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Notre Dame -10.5",
-       "odds": "-105",
-       "handle": 46,
-       "bets": 43
-      },
-      {
-       "label": "Iowa +10.5",
-       "odds": "-115",
-       "handle": 54,
-       "bets": 57
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 43.5",
-       "odds": "-118",
-       "handle": 83,
-       "bets": 79
-      },
-      {
-       "label": "Under 43.5",
-       "odds": "-102",
-       "handle": 17,
-       "bets": 21
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAF",
-   "matchup": "BYU @ Georgia",
-   "start": "Fri 1/1 \u00b7 4:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Georgia",
-       "odds": "-900",
-       "handle": 75,
-       "bets": 88
-      },
-      {
-       "label": "BYU",
-       "odds": "+600",
-       "handle": 25,
-       "bets": 12
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Georgia -17.5",
-       "odds": "-112",
-       "handle": 45,
-       "bets": 37
-      },
-      {
-       "label": "BYU +17.5",
-       "odds": "-108",
-       "handle": 55,
-       "bets": 63
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 49.5",
-       "odds": "-115",
-       "handle": 88,
-       "bets": 87
-      },
-      {
-       "label": "Under 49.5",
-       "odds": "-105",
-       "handle": 12,
-       "bets": 13
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "league": "NCAAF",
-   "matchup": "Texas @ Wake Forest",
-   "start": "Fri 1/1 \u00b7 8:00 PM ET",
-   "markets": [
-    {
-     "name": "Moneyline",
-     "sides": [
-      {
-       "label": "Wake Forest",
-       "odds": "+145",
-       "handle": 41,
-       "bets": 45
-      },
-      {
-       "label": "Texas",
-       "odds": "-175",
-       "handle": 59,
-       "bets": 55
-      }
-     ]
-    },
-    {
-     "name": "Spread",
-     "sides": [
-      {
-       "label": "Texas -3.5",
-       "odds": "-105",
-       "handle": 44,
-       "bets": 45
-      },
-      {
-       "label": "Wake Forest +3.5",
-       "odds": "-115",
-       "handle": 56,
-       "bets": 55
-      }
-     ]
-    },
-    {
-     "name": "Total",
-     "sides": [
-      {
-       "label": "Over 43.5",
-       "odds": "-115",
-       "handle": 20,
-       "bets": 60
-      },
-      {
-       "label": "Under 43.5",
-       "odds": "-105",
-       "handle": 80,
-       "bets": 40
+       "handle": 73,
+       "bets": 25
       }
      ]
     }
@@ -299,15 +149,15 @@
      "sides": [
       {
        "label": "Wisconsin",
-       "odds": "+114",
-       "handle": 61,
-       "bets": 23
+       "odds": "+110",
+       "handle": 43,
+       "bets": 26
       },
       {
        "label": "Oklahoma",
-       "odds": "-135",
-       "handle": 39,
-       "bets": 77
+       "odds": "-130",
+       "handle": 57,
+       "bets": 74
       }
      ]
     },
@@ -315,16 +165,16 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Oklahoma -2.5",
-       "odds": "-110",
-       "handle": 91,
-       "bets": 70
+       "label": "Oklahoma -1.5",
+       "odds": "-115",
+       "handle": 82,
+       "bets": 67
       },
       {
-       "label": "Wisconsin +2.5",
-       "odds": "-110",
-       "handle": 9,
-       "bets": 30
+       "label": "Wisconsin +1.5",
+       "odds": "-105",
+       "handle": 18,
+       "bets": 33
       }
      ]
     },
@@ -332,16 +182,74 @@
      "name": "Total",
      "sides": [
       {
-       "label": "Over 38.5",
-       "odds": "-105",
-       "handle": 70,
-       "bets": 58
+       "label": "Over 37.5",
+       "odds": "-115",
+       "handle": 79,
+       "bets": 66
       },
       {
-       "label": "Under 38.5",
-       "odds": "-115",
-       "handle": 30,
-       "bets": 42
+       "label": "Under 37.5",
+       "odds": "-105",
+       "handle": 21,
+       "bets": 34
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAF",
+   "matchup": "Texas @ Wake Forest",
+   "start": "Sat 1/2 \u00b7 4:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Wake Forest",
+       "odds": "+142",
+       "handle": 41,
+       "bets": 43
+      },
+      {
+       "label": "Texas",
+       "odds": "-170",
+       "handle": 59,
+       "bets": 57
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Texas -3.5",
+       "odds": "+100",
+       "handle": 34,
+       "bets": 43
+      },
+      {
+       "label": "Wake Forest +3.5",
+       "odds": "-120",
+       "handle": 66,
+       "bets": 57
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 49.5",
+       "odds": "-110",
+       "handle": 32,
+       "bets": 59
+      },
+      {
+       "label": "Under 49.5",
+       "odds": "-110",
+       "handle": 68,
+       "bets": 41
       }
      ]
     }
@@ -350,22 +258,22 @@
   {
    "league": "NCAAF",
    "matchup": "Memphis @ Louisiana Tech",
-   "start": "Sat 1/2 \u00b7 3:30 PM ET",
+   "start": "Sat 1/2 \u00b7 4:00 PM ET",
    "markets": [
     {
      "name": "Moneyline",
      "sides": [
       {
        "label": "Louisiana Tech",
-       "odds": "+330",
-       "handle": 1,
-       "bets": 4
+       "odds": "+340",
+       "handle": 5,
+       "bets": 7
       },
       {
        "label": "Memphis",
-       "odds": "-425",
-       "handle": 99,
-       "bets": 96
+       "odds": "-440",
+       "handle": 95,
+       "bets": 93
       }
      ]
     },
@@ -373,15 +281,15 @@
      "name": "Spread",
      "sides": [
       {
-       "label": "Memphis -10.5",
-       "odds": "-112",
-       "handle": 98,
+       "label": "Memphis -11.5",
+       "odds": "-108",
+       "handle": 97,
        "bets": 62
       },
       {
-       "label": "Louisiana Tech +10.5",
-       "odds": "-108",
-       "handle": 2,
+       "label": "Louisiana Tech +11.5",
+       "odds": "-112",
+       "handle": 3,
        "bets": 38
       }
      ]
@@ -392,14 +300,14 @@
       {
        "label": "Over 54.5",
        "odds": "-115",
-       "handle": 34,
-       "bets": 75
+       "handle": 42,
+       "bets": 70
       },
       {
        "label": "Under 54.5",
        "odds": "-105",
-       "handle": 66,
-       "bets": 25
+       "handle": 58,
+       "bets": 30
       }
      ]
     }
@@ -416,14 +324,14 @@
       {
        "label": "North Dakota State",
        "odds": "-395",
-       "handle": 93,
-       "bets": 97
+       "handle": 90,
+       "bets": 95
       },
       {
        "label": "Ohio",
        "odds": "+310",
-       "handle": 7,
-       "bets": 3
+       "handle": 10,
+       "bets": 5
       }
      ]
     },
@@ -433,14 +341,14 @@
       {
        "label": "North Dakota State -10",
        "odds": "-110",
-       "handle": 76,
-       "bets": 57
+       "handle": 79,
+       "bets": 54
       },
       {
        "label": "Ohio +10",
        "odds": "-110",
-       "handle": 24,
-       "bets": 43
+       "handle": 21,
+       "bets": 46
       }
      ]
     },
@@ -450,14 +358,14 @@
       {
        "label": "Over 44.5",
        "odds": "-102",
-       "handle": 78,
-       "bets": 75
+       "handle": 92,
+       "bets": 72
       },
       {
        "label": "Under 44.5",
        "odds": "-118",
-       "handle": 22,
-       "bets": 25
+       "handle": 8,
+       "bets": 28
       }
      ]
     }
@@ -466,7 +374,7 @@
   {
    "league": "NCAAF",
    "matchup": "Iowa State @ LSU",
-   "start": "Sat 1/2 \u00b7 7:30 PM ET",
+   "start": "Sat 1/2 \u00b7 7:50 PM ET",
    "markets": [
     {
      "name": "Moneyline",
@@ -474,13 +382,13 @@
       {
        "label": "LSU",
        "odds": "-278",
-       "handle": 60,
+       "handle": 77,
        "bets": 94
       },
       {
        "label": "Iowa State",
        "odds": "+225",
-       "handle": 40,
+       "handle": 23,
        "bets": 6
       }
      ]
@@ -491,14 +399,14 @@
       {
        "label": "LSU -7",
        "odds": "-105",
-       "handle": 85,
-       "bets": 51
+       "handle": 68,
+       "bets": 66
       },
       {
        "label": "Iowa State +7",
        "odds": "-115",
-       "handle": 15,
-       "bets": 49
+       "handle": 32,
+       "bets": 34
       }
      ]
     },
@@ -507,15 +415,189 @@
      "sides": [
       {
        "label": "Over 52.5",
-       "odds": "-112",
-       "handle": 100,
-       "bets": 100
+       "odds": "-115",
+       "handle": 99,
+       "bets": 80
       },
       {
        "label": "Under 52.5",
+       "odds": "-105",
+       "handle": 1,
+       "bets": 20
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Charleston Southern @ Longwood",
+   "start": "Fri 1/1 \u00b7 5:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Longwood",
+       "odds": "-191",
+       "handle": 85,
+       "bets": 45
+      },
+      {
+       "label": "Charleston Southern",
+       "odds": "+157",
+       "handle": 15,
+       "bets": 55
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Longwood -4.5",
+       "odds": "-110",
+       "handle": 86,
+       "bets": 65
+      },
+      {
+       "label": "Charleston Southern +4.5",
+       "odds": "-110",
+       "handle": 14,
+       "bets": 35
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 162.5",
+       "odds": "-113",
+       "handle": 31,
+       "bets": 45
+      },
+      {
+       "label": "Under 162.5",
+       "odds": "-107",
+       "handle": 69,
+       "bets": 55
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Illinois Chicago @ Belmont",
+   "start": "Fri 1/1 \u00b7 5:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Belmont",
+       "odds": "+101",
+       "handle": 57,
+       "bets": 46
+      },
+      {
+       "label": "Illinois Chicago",
+       "odds": "-122",
+       "handle": 43,
+       "bets": 54
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Illinois Chicago -1.5",
+       "odds": "-112",
+       "handle": 10,
+       "bets": 30
+      },
+      {
+       "label": "Belmont +1.5",
        "odds": "-108",
-       "handle": 0,
-       "bets": 0
+       "handle": 90,
+       "bets": 70
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 134.5",
+       "odds": "-106",
+       "handle": 84,
+       "bets": 50
+      },
+      {
+       "label": "Under 134.5",
+       "odds": "-115",
+       "handle": 16,
+       "bets": 50
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "league": "NCAAB",
+   "matchup": "Fairfield @ Rider",
+   "start": "Fri 1/1 \u00b7 7:00 PM ET",
+   "markets": [
+    {
+     "name": "Moneyline",
+     "sides": [
+      {
+       "label": "Rider",
+       "odds": "+351",
+       "handle": 6,
+       "bets": 7
+      },
+      {
+       "label": "Fairfield",
+       "odds": "-450",
+       "handle": 94,
+       "bets": 93
+      }
+     ]
+    },
+    {
+     "name": "Spread",
+     "sides": [
+      {
+       "label": "Fairfield -9.5",
+       "odds": "-104",
+       "handle": 35,
+       "bets": 58
+      },
+      {
+       "label": "Rider +9.5",
+       "odds": "-116",
+       "handle": 65,
+       "bets": 42
+      }
+     ]
+    },
+    {
+     "name": "Total",
+     "sides": [
+      {
+       "label": "Over 138.5",
+       "odds": "-109",
+       "handle": 23,
+       "bets": 39
+      },
+      {
+       "label": "Under 138.5",
+       "odds": "-111",
+       "handle": 77,
+       "bets": 61
       }
      ]
     }
